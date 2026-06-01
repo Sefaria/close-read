@@ -1,0 +1,337 @@
+{
+  "sheet_id": 161917,
+  "year_g": "1942",
+  "year_he": "תש\"ב",
+  "title": "פרשת בהעלותך תש\"ב - תלונות ישראל",
+  "sefaria_url": "https://www.sefaria.org/sheets/161917",
+  "sections": [
+    {
+      "letter": "_intro",
+      "label": "(opening)",
+      "prose": [
+        "עצה טובה: למד תהלים ע\"ח ועיין ברש\"י ורד\"ק שם."
+      ],
+      "sources": [],
+      "questions": []
+    },
+    {
+      "letter": "א",
+      "label": "א. \"כמתאוננים\"",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:1",
+          "he": "\"וַיְהִי הָעָם כְּמִתְאֹנְנִים רַע בְּאָזְנֵי ה' וַיִּשְׁמַע ה' וַיִּחַר אַפּוֹ וַתִּבְעַר בָּם אֵשׁ ה' וַתֹּאכַל בִּקְצֵה הַמַּחֲנֶה\"",
+          "en": "And the people were as murmurers, speaking evil in the ears of the LORD; and when the LORD heard it, His anger was kindled; and the fire of the LORD burnt among them, and devoured in the uttermost part of the camp."
+        },
+        {
+          "ref": "Rashi on Numbers 11:1:2",
+          "he": "ד\"ה כמתאוננים: אין מתאוננים אלא לשון עלילה - מבקשים עלילה האיך לפרוש מאחרי המקום, וכן הוא אומר בשמשון (שופטים י\"ד ד') \"כי תואנה הוא מבקש\".",
+          "en": "כמתאננים — The term מתאננים denotes [people who seek] “a pretext” — they seek a pretext how to separate themselves from following the Omnipresent. Similarly is stated in the narrative of Samson, (Judges 14:4) “for he sought a pretext (תואנה) [against the Philistines]” (Sifrei Bamidbar 85)."
+        },
+        {
+          "ref": "Rashi on Numbers 11:1:3",
+          "he": "ד\"ה רע באוזני ה': תואנה שהיא רעה באוזני ה' שמתכוונים שתבוא באזניו ויקניט. אמרו: אוי לנו כמה לבטנו בדרך הזה שלשה ימים, שלא נחנו מעינוי הדרך.",
+          "en": "רע באזני ה׳ means a pretext that was evil in the ears of the Lord, i.e., that they intended that it should reach His ears and that He might show annoyance. They said: “Woe unto us! How weary we have become on this journey: it is now three days that we have had no rest from the wearisomeness of the march!”"
+        },
+        {
+          "ref": "Ibn Ezra on Numbers 11:1:2",
+          "he": "ד\"ה כמתאוננים: מגזרת אוון, וכן \"מחשבות אונך\" וטעם \"וישמע ה'\" שדיברו דברי אוון.",
+          "en": ""
+        },
+        {
+          "ref": "Ramban on Numbers 11:1:1",
+          "he": "ד\"ה כמתאוננים: ... ואמר \"כמתאוננים\", כי היו מדברים במר נפשם כאשר יעשו הכואבים. והיה רע בעיני ה', שהיה להם ללכת אחריו בשמחה ובטוב לבב מרוב כל טובה אשר נתן להם, והם היו כאנוסים ומוכרחין מתאוננים ומתרעמים על עניינם. ולכך אמר בשנייה (פסוק ד') \"וישובו ויבכו גם בני ישראל\", כי היה חטאם הראשון להתרעם על חסרון הנאותיהם במדבר, וישובו עוד לעשות כעניין ההוא, ולא לקחו מוסר על אש ה' שבערה בם.",
+          "en": "And the people were like mitonenim: Ibn Ezra explained: \"It is the same language as 'evil,' like it is used in the phrase 'your evil thoughts' (Jeremiah 4:14)...that is, they spoke evil words.\" But this is not correct. For why would the Torah hide their sin instead of telling us explicitly, like in every other place? The correct explanation seems to me to be that when they distanced themselves from Mount Sinai, which was almost like a permanent encampment, and then, after their first journey, found themselves in the vast terrifying wilderness, they made themselves uncomfortable. They said, \"What will we do, how will we live in this wilderness? What will we eat and drink? How can we handle this oppression? When will we leave [this wilderness]? [Mitonenim, then] is like in the verse \"What should a living man complain (yitonen) of? Each of his own sins\" (Lamentations 3:39), meaning the pain and suffering one brings upon himself. Similarly, \"the child of my pain (oni),\" (Genesis 35:18); also in \"The fisherman will lament (anu) and mourn\" (Isaiah 19:8). Since the text says that the people were in pain and sorrow, it mentions and tells us their sin [explicitly], as they were speaking from the bitterness of their souls like people who are in pain do. And this was wicked in the eyes of God, for they should have followed Him with joy and good spirit from all of the good that God had bestowed upon them. Instead, they were like people being forced, like people in pain, like people who were annoyed at their poor situation. This is also why the Torah tells us a second time (in verse 4) that the Children of Israel returned and cried. Their first sin was that they were annoyed that they lacked enjoyable things in the wilderness. They then repeated this sin instead of receiving message of the fire of God that burned among them [after the first sin]."
+        },
+        {
+          "ref": "Sforno on Numbers 11:1:1",
+          "he": "ד\"ה כמתאוננים: על טורח הדרך, לא מתאוננים בלבם באמת, כי לא היתה אצלם שום סיבה ראויה לזה שיתאוננו, אבל היו מתאוננים בדבריהם לנסות.",
+          "en": "כמתאוננים, on account of the difficulties of the journey. They did not actually complain in their hearts as they had nothing to complain about. They only voiced complaints as a form of testing G’d."
+        }
+      ],
+      "questions": [
+        "1.  מה היה חטא העם בתבערה, לפי המפרשים?",
+        "2. מה פירוש המילה \"כמתאוננים\", לפי הנ\"ל?"
+      ]
+    },
+    {
+      "letter": "ב",
+      "label": "ב. \"וישובו\"",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:4",
+          "he": "\"וַיָּשֻׁבוּ\"",
+          "en": "And the mixed multitude that was among them fell a lusting; and the children of Israel also wept on their part, and said: ‘Would that we were given flesh to eat!"
+        },
+        {
+          "ref": "Rashi on Numbers 11:4:2",
+          "he": "ד\"ה וישובו: גם בני ישראל ויבכו עמהם.",
+          "en": "וישבו גם בני ישראל ויבכו AND THE CHILDREN OF ISRAEL ALSO AGAIN WEPT together with them."
+        },
+        {
+          "ref": "Sforno on Numbers 11:4:1",
+          "he": "ד\"ה וישובו ויבכו: חזרו להיות כמתאוננים לנסות, ובכו עתה על שיצאו מצרים כמואסים מעלת היות השכינה ביניהם, כאשר העיד באמרו \"יען כי מאסתם את ה' אשר בקרבכם ותבכו לפניו לאמר למה זה יצאנו ממצרים\".",
+          "en": "וישובו ויבכו, they again pretended to have justified complaints, testing G’d’s patience. This time they cried that they had agreed to leave Egypt. This was equivalent to insulting the Presence of the Shechinah that had honoured them with its presence amongst them. Moses tells them this explicitly in verse 20 when he said: יען מאסתם את ה' אשר ,בקרבכם ותבכו לפניו לאמור למה זה יצאנו ממצרים?, “because you despised the Lord Who is in your midst and you cried, saying: “why is this that we left Egypt?”"
+        },
+        {
+          "ref": "Ramban on Numbers 11:1:1",
+          "he": "וראה גם הרמב\"ן:\nד\"ה כמתאוננים: ... ואמר \"כמתאוננים\", כי היו מדברים במר נפשם כאשר יעשו הכואבים. והיה רע בעיני ה', שהיה להם ללכת אחריו בשמחה ובטוב לבב מרוב כל טובה אשר נתן להם, והם היו כאנוסים ומוכרחין מתאוננים ומתרעמים על עניינם. ולכך אמר בשנייה (פסוק ד') \"וישובו ויבכו גם בני ישראל\", כי היה חטאם הראשון להתרעם על חסרון הנאותיהם במדבר, וישובו עוד לעשות כעניין ההוא, ולא לקחו מוסר על אש ה' שבערה בם.",
+          "en": "And the people were like mitonenim: Ibn Ezra explained: \"It is the same language as 'evil,' like it is used in the phrase 'your evil thoughts' (Jeremiah 4:14)...that is, they spoke evil words.\" But this is not correct. For why would the Torah hide their sin instead of telling us explicitly, like in every other place? The correct explanation seems to me to be that when they distanced themselves from Mount Sinai, which was almost like a permanent encampment, and then, after their first journey, found themselves in the vast terrifying wilderness, they made themselves uncomfortable. They said, \"What will we do, how will we live in this wilderness? What will we eat and drink? How can we handle this oppression? When will we leave [this wilderness]? [Mitonenim, then] is like in the verse \"What should a living man complain (yitonen) of? Each of his own sins\" (Lamentations 3:39), meaning the pain and suffering one brings upon himself. Similarly, \"the child of my pain (oni),\" (Genesis 35:18); also in \"The fisherman will lament (anu) and mourn\" (Isaiah 19:8). Since the text says that the people were in pain and sorrow, it mentions and tells us their sin [explicitly], as they were speaking from the bitterness of their souls like people who are in pain do. And this was wicked in the eyes of God, for they should have followed Him with joy and good spirit from all of the good that God had bestowed upon them. Instead, they were like people being forced, like people in pain, like people who were annoyed at their poor situation. This is also why the Torah tells us a second time (in verse 4) that the Children of Israel returned and cried. Their first sin was that they were annoyed that they lacked enjoyable things in the wilderness. They then repeated this sin instead of receiving message of the fire of God that burned among them [after the first sin]."
+        }
+      ],
+      "questions": [
+        "מה קשה למפרשים, וכיצד הם מתרצים את הקשיים האלה?"
+      ]
+    },
+    {
+      "letter": "ג",
+      "label": "ג. \"אשר נאכל במצרים חינם\"",
+      "prose": [
+        "עיין גם תרגום יונתן בן עוזיאל:\n...דהוינא אכלין במצרים מגן בלא תפקידתא."
+      ],
+      "sources": [
+        {
+          "ref": "Numbers 11:5",
+          "he": "\"אֲשֶׁר נֹאכַל בְּמִצְרַיִם חִנָּם\"",
+          "en": "We remember the fish, which we were wont to eat in Egypt for nought; the cucumbers, and the melons, and the leeks, and the onions, and the garlic;"
+        },
+        {
+          "ref": "Rashi on Numbers 11:5:1",
+          "he": "ד\"ה אשר נאכל במצרים חינם: אם תאמר שמצריים נותנים להם דגים חינם, והלוא כבר נאמר (שמות ה' י\"ח) \"ותבן לא יינתן לכם\", אם תבן לא היו נותנין להם חינם, דגים היו נותנין להם חינם? ומהו אומר חינם, חינם מן המצות.",
+          "en": "אשר נאכל במצרים חנם [WE REMEMBER THE FISH] WHICH WE DID EAT IN EGYPT FOR NOTHING — If you say that they meant that the Egyptians gave them fish for nothing (without payment), then I ask, “But does it not state, (Exodus 5:18): [Go, therefore, now, and work], for there shall no straw be given you”? Now, if they did not give them straw for nothing, would they have given them fish for nothing! — What then is the force of the word חנם? It means: free from (i.e. without us having been burdened with) heavenly commands (Sifrei Bamidbar 87)."
+        },
+        {
+          "ref": "Ramban on Numbers 11:4:2",
+          "he": "ד\"ה ויאמרו מי יאכילנו בשר: כי לא היה לכל העם בשר לאכול בכל יום, אף על פי שאכלו ממנו פעמים רבות. והיה למקצתם מקנה ואכלו ממנו הגדולים, כמנהג המחנות ומקומות היוקר. אבל בדגים אמרו (פסוק ה') \"זכרנו את הדגה\", כזוכר הנשכחות, כי לא אכלו דגים מיום צאתם ממצרים ועד הנה.",
+          "en": ""
+        },
+        {
+          "ref": "Ibn Ezra on Numbers 11:5:2",
+          "he": "ד\"ה חינם: בזול, כאילו היא חינם.",
+          "en": ""
+        },
+        {
+          "ref": "Shadal on Numbers 11:5:1",
+          "he": "ד\"ה חינם: חינם ממש, כי המצרים היו מפרנסים את ישראל, כדי שיוכלו לעבוד עבודתם, והיו מאכילים אותם דברים המצויים שם בזול מאד, כגון דגים, קישואים... וכן מצינו בהרודוט, כי על פירמידה אחת במצרים היה כתוב, כי המלך אשר הקים אותה, הוציא 1600 כיכרים שומים ובצלים לפרנסת הפועלים, גם כתב הרודוט, כי המצרים לא היו אוכלים דגים, ומזה יובן למה היו נותנים אותם לישראל... או שהיו נמאסים בעיניהם, ואז ייתכן שיאכילם לאחרים.",
+          "en": ""
+        }
+      ],
+      "questions": [
+        "1.  מה מביא את רש\"י לפרש כך?",
+        "2.  מה קשה למפרשים, ומה תירוצם?"
+      ]
+    },
+    {
+      "letter": "ד",
+      "label": "ד. \"אל המן עינינו\"",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:6",
+          "he": "\"אֶל הַמָּן עֵינֵינוּ\"",
+          "en": "but now our soul is dried away; there is nothing at all; we have nought save this manna to look to.’—"
+        },
+        {
+          "ref": "Rashi on Numbers 11:6:1",
+          "he": "ד\"ה אל המן עינינו: מן בשחר, מן בערב.",
+          "en": "אל המן עינינו OUR EYES ARE ON THIS MANNA (i. e. we see nothing but this manna) — “manna in the morning, manna in the evening!” (Sifrei Bamidbar 87)"
+        },
+        {
+          "ref": "Ramban on Numbers 11:6:1",
+          "he": "ד\"ה וטעם נפשנו יבשה: שנתחמם טבעם מרוב התאוות ויבשה לה כדברי אונקלוס. או נפשנו יבשה, כי אין לה כל ללחלח אותה, כי המאכל מוליד הליחות בגוף וישיב הנפש רווה. ואומרו \"בלתי אל המן עינינו\" - שאפילו המזון אשר אנו חיים בו איננו בידינו שתהיה נפשנו דשנה ושבעה בו, אבל נתאוה לו ונישא עינינו אליו בכל עת, כי באולי יבוא לנו, והנה אין כל בלתי תוחלת המן. אמרו המשל הידוע (יומא עד ב): אינו דומה מי שיש לו פת בסלו, למי שאין לו פת בסלו. וסיפר הכתוב כמה מעלות במן, ואמר שטעמו כטעם לשד השמן, להגיד כי נפש אוכליו לא תיבש, כי הוא ילחלח וירוה, ותהיה נפש אוכליו כגן רוה וכמוצא מים.",
+          "en": ""
+        }
+      ],
+      "questions": [
+        "מה בין רש\"י לרמב\"ן בפרוש המילים \"אל המן עינינו\"?"
+      ]
+    },
+    {
+      "letter": "ה",
+      "label": "ה. \"והמן כזרע גד\"",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:7",
+          "he": "\"וְהַמָּן כִּזְרַע גַּד הוּא וְעֵינוֹ כְּעֵין הַבְּדֹלַח\"",
+          "en": "Now the manna was like coriander seed, and the appearance thereof as the appearance of bdellium."
+        },
+        {
+          "ref": "Rashi on Numbers 11:7:1",
+          "he": "ד\"ה והמן כזרע גד: מי שאמר זו לא אמר זו. ישראל אומרים \"בלתי אל המן עינינו\". והקדוש ברוך הוא הכתיב בתורה \"והמן כזרע גד\" וגו'. כלומר רְאו באי עולם על מה מתלוננים בני, והמן כך וכך הוא חשוב.",
+          "en": "והמן כזרע נד AND THE MANNA WAS AS CORIANDER SEED — He who said that (the previous verse) did not say this: Israel said, “our eyes are only on this manna”, but the Holy One, blessed be He had it written in the Torah, and the manna was like coriander seed” — as much as to say “See, ye people of the world, about what My sons were complaining, whilst as a matter of fact the manna is excellent in so many different ways!” (Sifrei Bamidbar 88)."
+        },
+        {
+          "ref": "Rashbam on Numbers 11:7:1",
+          "he": "ד\"ה והמן כזרע גד: כלומר נראה קשה ויבש, ולכך היו אומרים ונפשנו יבשה, כאדם שאוכל חיטים יבשים. ואם כן למה חרה אפו של הקדוש ברוך הוא כאמור לפנינו? ועתה מפרש טעם של חרון אף שהרי כשטחנו בריחים או דכו במדוכה אז, והיה טעמו כטעם לשד השמן. אז מתחלף טעמו שהיה מתחילה מתוק כצפיחית בדבש כזיתים וכאגוזים קודם טחינה. אבל לאחר טחינה או כתישה במכתשת אז \"והיה טעמו\", נעשה עתה טעמו כלחלוח של שמן ובשר שמן, כמו שמן זיתים ואגוזים לאחר טחינה, שנתחלף טעמן. ולפיכך \"וישמע ה' ויחר אפו\". שכשרוצים טוחנים אותו, ונעשה כשמן, ואין מאכלם יבש. כאן כתיב \"והיה טעמו\", שמתחלף טעמו הראשון, אבל בפרשת בשלח כתיב: \"וטעמו כצפיחית בדבש\", - שזהו טעמו קודם שיש בו טעם שמן.",
+          "en": "והמן כזרע גד הוא, whereas its appearance was like that of crystals. In other words, whereas in fact it was soft inside, it appeared hard from the outside. When looking at it the people said ונפשנו יבשה, “we are completely dried out, like someone who has to eat hard and dry kernels of wheat. If so, why did G’d become angry as we are told in verse 10?\n Now the Torah explains the reason for G’d’s anger. When the people would grind the manna crystals in their mortars or mills, its taste was like something creamy, oily. This taste which originally had been described as similar to crackers smeared with honey (Exodus 15,31) changed to be like nuts after they are ground. After undergoing grinding it now became moist and like an oily substance. Seeing that it did not taste dry at all, the people’s complaint was unfounded, and this is why G’d became angry at the unjustified accusation that the manna was the reason that their whole system dried out. In Beshalach, where the taste is described as a wafer smeared with honey, the Torah spoke about what the manna tasted like raw, in its original state, prior to assuming the taste of rich cream."
+        }
+      ],
+      "questions": [
+        "1.  מה הקשר בין הפסוקים ד'-ו' ובין הפסוקים ז'-ט', לפי רש\"י ורשב\"ם?",
+        "2.  פרש את הביטוי בדברי רש\"י \"מי שאמר זו לא אמר זו\". הידועים לך בתנ\"ך מקומות מעין \"מי שאמר זו לא אמר זו\"? (הערה: עיין בראשית פרק כ\"א פסוק כ\"ו, ונסה לפרש את הפסוק בדרך זו!)."
+      ]
+    },
+    {
+      "letter": "ו",
+      "label": "ו. \"האנכי הריתי...\"",
+      "prose": [
+        "ראב\"ע:\nד\"ה הריתי: האני אמם."
+      ],
+      "sources": [
+        {
+          "ref": "Numbers 11:12",
+          "he": "\"הֶאָנֹכִי הָרִיתִי אֵת כָּל הָעָם הַזֶּה אִם אָנֹכִי יְלִדְתִּיהוּ כִּי תֹאמַר אֵלַי שָׂאֵהוּ בְחֵיקֶךָ כַּאֲשֶׁר יִשָּׂא הָאֹמֵן אֶת הַיֹּנֵק עַל הָאֲדָמָה אֲשֶׁר נִשְׁבַּעְתָּ לַאֲבֹתָיו\"",
+          "en": "Have I conceived all this people? have I brought them forth, that Thou shouldest say unto me: Carry them in thy bosom, as a nursing-father carrieth the sucking child, unto the land which Thou didst swear unto their fathers?"
+        },
+        {
+          "ref": "Ramban on Numbers 11:12:1",
+          "he": "ד\"ה האנכי הריתי את כל העם הזה: על דעת אונקלוס כמו על \"ברכות הורי\" (בראשית מ\"ט כ\"ו), כי האב ייקרא הורה, מפני שנותן ומזמין ההריון, יאמר אם אני אביהם, או אמם שילדתי אותם. \nובעלי הפשט אמרו בהיפך, האנכי אמם שהייתי הרה בהם ויולדת. וכן \"ותהר את מרים ואת שמַי\" (דה\"י א' ד' י\"ז) שהרתה וילדה אותם, או אנכי אביהם שילדתיהו, כמו \"ויולד נח\" (בראשית ו' י'), \"לאביך זה ילדך\" (משלי כ\"ג כ\"ב), וזולתם. ואמר \"כאשר ישא האומן את היונק\" - האב או האם. \nועל דעתי הכל מליצה באם, וטעמו כמו האנכי הריתי את כל העם הזה ואנכי ילדתיהו, והזכיר כן כי האשה תסבול צער גידול הבנים בזכרה מה שסבלה בהם מלידה ומבטן ומהריון. ואמר \"אומן\", כי הוא אומן לא אומנת.",
+          "en": ""
+        },
+        {
+          "ref": "Onkelos Numbers 11:12",
+          "he": "האב אנא לכל עמא הדין אם בני אינון דאמרת לי סוברהי בתוקפך כמא דמסובר תורביינא ית ינקא על ארעא דקיימתא לאבהתוהי.",
+          "en": ""
+        },
+        {
+          "ref": "Ramban on Numbers 11:12:1",
+          "he": "ד\"ה ילדיתיהו: או אני אביהם כמו: \"ילד את שלח\".",
+          "en": ""
+        }
+      ],
+      "questions": [
+        "1.  מה קשה לו, ומה ההבדל בין שלושת הפירושים המובאים בדבריו?",
+        "לאיזה מהם דומה תרגום אונקלוס, ולאיזה מהם מתאימה דרך הראב\"ע?"
+      ]
+    },
+    {
+      "letter": "ז",
+      "label": "ז. שאלות ודיוקים ברש\"י",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:15",
+          "he": "\"וְאִם כָּכָה אַתְּ עֹשֶׂה לִּי\"",
+          "en": "And if Thou deal thus with me, kill me, I pray Thee, out of hand, if I have found favour in Thy sight; and let me not look upon my wretchedness.’"
+        },
+        {
+          "ref": "Rashi on Numbers 11:15:1",
+          "he": "ד\"ה ואם ככה את עושה לי: תשש כוחו של משה כנקבה. כשהראהו הקדוש ברוך הוא הפורענות שהוא עתיד להביא עליהם על זאת, אמר לפניו: אם כן, הרגני תחילה.",
+          "en": "ואם ככה את עשה לי AND IF THOU DO THUS WITH ME [KILL ME, I PRAY THEE …] — The Hebrew word for “Thou” appears in the feminine form את instead of the masculine אתה to intimate that Moses’ strength grew weak as that of a woman when the Holy one, blessed be He, showed him the punishment which He was to bring in future upon them for this (for their sin). He, (Moses) therefore, said before Him, “If so, kill me first” (Sifrei Bamidbar 91)."
+        },
+        {
+          "ref": "Sforno on Numbers 11:15:1",
+          "he": "ד\"ה ואם ככה את עושה לי: ואם אתה השלם נמנע משלמות ההנהגה הראויה ממך, ותנהיגם ככה, באופן חסר כהנהגת הנקבה בשבילי ולכבודי, ולא תשתף אחרים עמי כדי שלא לפגום כבודי - \"הרגני נא הרוג\"...",
+          "en": "ואם ככה את עושה לי, If You in Your perfection decided not to provide me with assistants in order not to belittle me in the eyes of the people, and You want to continue to lead the people in the manner which You have done so far, הרגני נא הרוג אם מצאתי חן בעיניך, so that You will be free to appoint someone else, someone, or several, who are able to lead the people more perfectly. This is reminiscent of what the sages have said about the prophet Samuel who died before his time in order to enable the Kingdom of David to become reality sooner. (compare Tossaphot on Taanit 5)"
+        },
+        {
+          "ref": "Ramban on Numbers 11:15:1",
+          "he": "ד\"ה ואם ככה את עושה לי: תשש כוחו של משה כנקבה, שהראהו הקדוש ברוך הוא פורענות שהוא עתיד להביא עליהם על זאת, אמר לפניו: אם כן, הרגני נא הרוג, לשון רש\"י. ולא הבינותי זה, שכינוי \"את\" כלפי מעלה הוא, ועל דרך הפשט, מנהג הלשון הוא גם בזכר, \"את כרוב ממשח הסוכך\" (יחזקאל כח יד) ...",
+          "en": ""
+        },
+        {
+          "ref": "Haamek Davar on Numbers 11:15:1",
+          "he": "אם כמו שאתה מצמצם בצרכיהם, שאין להם תאוות נפשם, כך אתה מצמצם בכוחי, שאין אתה מחזק לבבי לסבול, עד שאני מרגיש כבדות המשא.",
+          "en": ""
+        }
+      ],
+      "questions": [
+        "1. מה הם שני הקשיים העומדים לפני רש\"י?",
+        "ואולי תוכל לבאר את דבריו אלה?",
+        "מה תיקן בפרושו זה?"
+      ]
+    },
+    {
+      "letter": "ח",
+      "label": "ח. \"ואל אראה ברעתי\"",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:15",
+          "he": "\"וְאַל אֶרְאֶה בְּרָעָתִי\"",
+          "en": "And if Thou deal thus with me, kill me, I pray Thee, out of hand, if I have found favour in Thy sight; and let me not look upon my wretchedness.’"
+        },
+        {
+          "ref": "Numbers 11:18",
+          "he": "דעת הזקנים מבעלי התוספות:\nכי טוב לי למות מיד ולא להיות מתנונה והולך בידם.",
+          "en": "And say thou unto the people: Sanctify yourselves against to-morrow, and ye shall eat flesh; for ye have wept in the ears of the LORD, saying: Would that we were given flesh to eat! for it was well with us in Egypt; therefore the LORD will give you flesh, and ye shall eat."
+        },
+        {
+          "ref": "Rashi on Numbers 11:15:2",
+          "he": "ד\"ה ואל אראה ברעתי: ברעתם היה לו לכתוב, אלא שכינה הכתוב. וזה אחד מתיקוני סופרים בתורה לכינוי ולתיקון הלשון.",
+          "en": "ואל אראה ברעתי AND LET ME NOT SEE MY EVIL — It ought to have written (according to the Midrashic explanation above) “and let me not see their evil”, only that Scripture modified the expression (i.e. it used a euphemistic expression referring the evil to himself instead of to the whole people). This is one of the variations occurring in the Torah such as writers make for the purpose of modifying and improving the phrase (cf. Rashi on Genesis 18:22 and Midrash Tanchuma, Beshalach 16)."
+        },
+        {
+          "ref": "Ibn Ezra on Numbers 11:15:2",
+          "he": "ד\"ה ואל אראה: עוד ברעה שאני בה, ואין צורך לתיקון סופרים.",
+          "en": ""
+        },
+        {
+          "ref": "Sforno on Numbers 11:15:2",
+          "he": "ד\"ה ואל אראה ברעתי: ברעת חסרון ההנהגה המסובבת בגללי, כי זה יהיה קשה עלי מן המוות.",
+          "en": "ואל אראה ברעתי, the result of my inadequacy as a leader. If I had to witness this, this would be worse for me than dying at this time."
+        }
+      ],
+      "questions": [
+        "1.  מה הקושי, וכיצד מתרצים אותו הפרשנים?",
+        "2. למה נדחק רש\"י לפרשו כתיקון סופרים, ולא פירשו כדברי הזקנים?"
+      ]
+    },
+    {
+      "letter": "ט",
+      "label": "ט. שאלה כללית",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 11:21",
+          "he": "\"וַיֹּאמֶר מֹשֶׁה שֵׁשׁ מֵאוֹת אֶלֶף רַגְלִי הָעָם אֲשֶׁר אָנֹכִי בְּקִרְבּוֹ וְאַתָּה אָמַרְתָּ בָּשָׂר אֶתֵּן לָהֶם וְאָכְלוּ חֹדֶשׁ יָמִים הֲצֹאן וּבָקָר יִשָּׁחֵט לָהֶם וּמָצָא לָהֶם אִם אֶת כָּל דְּגֵי הַיָּם יֵאָסֵף לָהֶם וּמָצָא לָהֶם\"",
+          "en": "And Moses said: ‘The people, among whom I am, are six hundred thousand men on foot; and yet Thou hast said: I will give them flesh, that they may eat a whole month!"
+        },
+        {
+          "ref": "Abarbanel on Torah, Numbers 11:1:14",
+          "he": "איך לא האמין אדון הנביאים בדבר האלקים ויכולת בורא עולם, הן הכה צור ויזובו מים והוריד המן – ואיך עתה יד ה' תקצר... \nואיך יצא מפי קדוש ה' כפירה כזאת בחוק היכולת האלוקית?",
+          "en": ""
+        },
+        {
+          "ref": "Rashi on Numbers 11:22:1",
+          "he": "ד\"ה הצאן ובקר יישחט: זה אחד מארבעה דברים שהיה רבי עקיבא דורש, ואין רבי שמעון דורש כמותו: רבי עקיבא אומר \"שש מאות אלף רגלי, ואתה אמרת בשר אתן להם ואכלו חודש ימים, הצאן ובקר\" וגו', הכל כמשמעו, מי יספיק להם, כעניין שנאמר (ויקרא כ\"ה כ\"ו) \"ומצא כדי גאולתו\". ואיזו קשה? זו או (במדבר כ' י') \"שמעו נא המורים\"? אלא לפי שלא אמר ברבים, חיסך לו הכתוב ולא נפרע ממנו, וזו של מריבה היתה בגלוי, לפיכך לא חיסך לו הכתוב. רבי שמעון אומר: חס ושלום, לא עלתה על דעתו של אותו צדיק כך, מי שכתוב בו (במדבר י\"ב ז') \"בכל ביתי נאמן הוא\", יאמר אין המקום מספיק לנו, אלא כך אמר: \"שש מאות אלף רגלי וגו' ואתה אמרת בשר אתן לחודש ימים\", ואחר כך תהרוג אומה גדולה כזו, \"הצאן ובקר יישחט להם\" כדי שייהרגו, ותהא אכילה זו מספקתן עד עולם? וכי שבחך הוא זה? אומרים לו לחמור: טול כור שעורים, ונחתוך ראשך. השיבו הקדוש ברוך הוא: ואם לא אתן יאמרו שקצרה ידי, הטוב בעינך שיד ה' תקצר בעיניהם, יאבדו הם ומאה כיוצא בהם, ואל תהי ידי קצרה לפניהם אפילו שעה אחת",
+          "en": "הצאן והבקר ישחט SHALL THE FLOCKS AND HERDS BE SLAUGHTERED [FOR THEM TO SUFFICE THEM?] — This is one of those four things (Biblical passages) which R. Akiba interpreted in a certain way but R. Simeon did not interpret them similarly. Rabbi Akiba says: שש מאות אלף רגלי ... ואתה אמרת בשר אתן להם ואכלו חדש ימים הצאן ובקר — all this is to be taken literally and the words ומצא להם should be rendered by “would it suffice for them?”, in the same sense as we find this word used in (Leviticus 25:26) “and he have sufficient (ומצא כדי) for redeeming it\" (ומצא להם is taken as the equivalent of ומצא כדי להם). Now — R. Akiba continued — which case was worse? This or that when Moses exclaimed, (Numbers 20:10) Hear now, ye rebels!?” Obviously this case here was worse, only because he did not utter his doubt in public, Scripture (God) showed some regard for him and did not punish him, whilst that sin at Meriba took place in public, therefore Scripture does not show any regard for him. Rabbi Simeon, however, says: “God forbid!” — “Such an idea never entered the mind of that righteous man! He of whom Scripture writes, (Numbers 12:7) ‘He is faithful in all my house’ — would he have said, ‘The Omnipresent cannot supply sufficient for us!’ But what he said was this: ‘[the people, amongst whom I am, are] six hundred thousand footmen; and Thou hast said, I will give them flesh, for a whole month — and then You want to kill a nation so great as this is?! Shall the flocks and the herds be slaughtered for them that they (the people) should immediately be killed, and this eating should be their last (lit., should satisfy them for ever: ומצא להם)?! Is this Your praise? Do people say to an ass, take (eat) this Kor of barley and then we will cut off thy head!’? The Holy One, blessed be He, thereupon said to him, ‘But if I do not give them flesh, they will say that My hand has waxed short; would it be pleasing to you that the hand of the Lord should appear in their eyes to have waxed short? — Let them and a hundred like them perish but let not My hand appear to them to have waxed short even for a single moment’!” (Tosefta Sotah 6:4)"
+        },
+        {
+          "ref": "Rashi on Numbers 11:23:1",
+          "he": "ד\"ה עתה תראה היקרך דברי: רבן גמליאל בנו של רבי יהודה הנשיא אומר: אי אפשר לעמוד על התפל, מאחר שאינן מבקשים אלא עלילה לא תספיק להם. סופן לדון אחריך, אם אתה נותן להם בשר בהמה גסה, יאמרו: דקה ביקשנו, ואם אתה נותן להם דקה, יאמרו: גסה ביקשנו, חיה ועוף ביקשנו, דגים וחגבים ביקשנו, אמר לו: אם כן, יאמרו שקצרה ידי. אמר לפניו: הריני הולך ומפייסן. אמר לו: עתה תראה היקרך דברי, שלא ישמעו לך. הלך משה לפייסן. אמר להם: \"היד ה' תקצר\", (תהלים ע\"ח כ') \"הן הכה צור ויזובו מים וגו' הגם לחם יוכל תת\". אמרו פשרה היא זו, אין בו כוח למלאות שאלתנו. וזהו שנאמר \"ויצא משה וידבר אל העם\", כיון שלא שמעו לו, ויאסוף שבעים איש וגו'.",
+          "en": "עתה תראה היקרך דברי THOU SHALT SEE NOW WHETHER MY WORD SHALL COME TO PASS UNTO THEE [OR NOT]. — R. Gamliel, the son of R. Judah ha-Nasi said, “The dialogue took the following course: Moses said, “One can never understand a babbler! (One can never fathom his meaning.) Since they are merely seeking a pretext You will never satisfy them (the meaning of the text is: If all the cattle in the world were slaughtered for them, ומצא להם, would this suffice them, i. e., would they be satisfied with that?), in the end they will always argue against You. If You give them flesh of large cattle (oxen) they will say ‘We wanted that of small cattle (sheep)’; if You will give them flesh of sheep, they will say We wanted that of oxen’, or, ‘we wanted wild beasts (venison) and fowls’, ‘we wanted fish and locusts!’ Thereupon He said to him, ‘If that be so and I give them nothing at all, they will say that My hand has waxed short!’ “Moses thereupon said, “I will go and appease them”. He answered him: “Thou shalt see now whether My word shall come to pass unto thee — for they will not listen to thee”. Moses went to appease them and said to them, “Is the hand of the Lord waxed short? Behold, he continued with the words used later by the Psalmist, (Psalms 78:20): “He smote the rock that the waters gushed out, etc. Surely then he can give bread also [and can provide flesh for His people!]”. But they (the Israelites) said: “This what you have said is only a compromise (a way of satisfying us). He has really no power to grant our request!” This is what Scripture means by: “and Moses went out and spake to the people [the words of the Lord]” (i.e. he told them the words used by the Lord only with a different implication). Since, however, they would not listen to him, he gathered the seventy men of the elders [of the people] etc.” (cf. Sifrei Bamidbar 95:1; Tosefta Sota 6:4)."
+        },
+        {
+          "ref": "Ibn Ezra on Numbers 11:23:1",
+          "he": "ד\"ה היד ה' תקצר: ולא אדע למה הצרה הזאת, רק הדבר כמשמעו, כי משה לא ידע כי ה' יחדש אות או מופת כי אם להצדיק נביאו, כאשר אפרש.",
+          "en": ""
+        },
+        {
+          "ref": "Sforno on Numbers 11:22:1",
+          "he": "ד\"ה הצאן ובקר יישחט ומצא להם: איך יספיק זה להסיר את תלונתם, מאחר שאינם שואלים בשר אלא כדי לנסות, כאמרו \"וינסו אל בלבבם\". הלוא אין ספק שכמו שניסו בזה ינסו במאכלים זולת זה לאין תכלית, ואתה לא תסיר את בחירתם, כאומרם ז\"ל: הכל בידי שמים חוץ מיראת שמים.",
+          "en": "At any rate, הצאן ובקר ישחט להם ומצא להם? how will that suffice to assuage their complaints, seeing that what they are really asking for is only in order to provoke, as pointed out in Psalms 78,18 וינסו א-ל בלבבם, “they provoked G’d in their hearts.” No doubt, just as they provoked, tested Your patience with this, they will do this with other foods, for no valid reason. The problem is that You will not deprive them of their freedom of will, as we know from the axiom “all is within the power of heaven except control of who will possess reverence for G’d.” (B’rachot 33)."
+        }
+      ],
+      "questions": [
+        "מה עונים על שאלת האברבנאל ר' שמעון ורבן גמליאל בנו של ר' יהודה הנשיא, שדבריהם מובאים ברש\"י לעיל? מהי תשובת ראב\"ע וספורנו?"
+      ]
+    },
+    {
+      "letter": "י",
+      "label": "י. שאלה באונקלוס",
+      "prose": [
+        "א) פסוק י\"ב בחיקך –\nבתקפך",
+        "ב) פסוק י\"ז וירדתי -\n ואתגליתי"
+      ],
+      "sources": [],
+      "questions": [
+        "מה ראה אונקלוס לתרגם:",
+        "ג) פסוק כ\"ג היד ה' תקצר –\nהמימרא דה' מתעכב?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2724 @@
+{
+  "title": {
+    "en": "Parshat Beha'alotcha",
+    "he": "פרשת בהעלותך",
+    "author": {
+      "en": "From the work of Nechama Leibowitz",
+      "he": "נחמה ליבוביץ"
+    },
+    "questionLabel": {
+      "en": "Nechama asks"
+    }
+  },
+  "sections": [
+    {
+      "id": "ov",
+      "title": {
+        "en": "Overview"
+      },
+      "primaryText": {
+        "ref": "Numbers 8:2",
+        "he": "דַּבֵּר אֶל אַהֲרֹן וְאָמַרְתָּ אֵלָיו בְּהַעֲלֹתְךָ אֶת הַנֵּרֹת אֶל מוּל פְּנֵי הַמְּנוֹרָה יָאִירוּ שִׁבְעַת הַנֵּרוֹת",
+        "en": "Speak to Aaron and say to him, “When you mount the lamps, let the seven lamps give light at the front of the lampstand.”",
+        "words": {
+          "behaalotcha": {
+            "he": "בְּהַעֲלֹתְךָ אֶת הַנֵּרֹת",
+            "en": "When you mount the lamps"
+          },
+          "menorah": {
+            "he": "פְּנֵי הַמְּנוֹרָה",
+            "en": "the lampstand"
+          },
+          "shivat": {
+            "he": "שִׁבְעַת הַנֵּרוֹת",
+            "en": "the seven lamps"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "ov-1",
+          "type": "narration",
+          "text": {
+            "en": "The parsha is named Beha'alotcha — “when you mount the lamps.”"
+          },
+          "highlight": [
+            "behaalotcha"
+          ]
+        },
+        {
+          "id": "ov-2",
+          "type": "narration",
+          "text": {
+            "en": "It opens with Aaron kindling the seven lamps of the menorah."
+          },
+          "highlight": [
+            "menorah",
+            "shivat"
+          ]
+        },
+        {
+          "id": "ov-3",
+          "type": "narration",
+          "text": {
+            "en": "Nechama Leibowitz returned to this parsha twenty-seven times between 1942 and 1971."
+          }
+        },
+        {
+          "id": "ov-4",
+          "type": "narration",
+          "text": {
+            "en": "Not once did she make the menorah the headline of a gilayon. In thirty years, the image the parsha is named for held nothing she chose to teach."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "ov-5",
+          "type": "narration",
+          "text": {
+            "en": "Every one of her sheets begins later — at the cloud, the trumpets, the craving for meat, the slander of Moses."
+          }
+        },
+        {
+          "id": "ov-6",
+          "type": "narration",
+          "text": {
+            "en": "The human crises of chapters 9 through 12 held almost everything."
+          }
+        },
+        {
+          "id": "ov-7",
+          "type": "narration",
+          "text": {
+            "en": "Her gilyonot cluster around five passages. Choose one, then choose her angle across the decades, and walk the sheet she actually wrote."
+          }
+        }
+      ]
+    },
+    {
+      "id": "root-fork",
+      "type": "decision",
+      "level": 0,
+      "prompt": {
+        "en": "Where would you like to begin?"
+      },
+      "branches": [
+        {
+          "id": "murmurers",
+          "label": {
+            "en": "The Murmurers"
+          },
+          "blurb": {
+            "en": "Numbers 11 — the craving for meat, the contempt for the manna, Moses at the end of his strength. Her largest cluster: ten gilyonot, 1942–1963."
+          },
+          "target": "section-murmurers"
+        },
+        {
+          "id": "miriam",
+          "label": {
+            "en": "Miriam & the Uniqueness of Moses"
+          },
+          "blurb": {
+            "en": "Numbers 12 — the Cushite woman, the prophet like no other, and Aaron's plea for his sister. Seven gilyonot, 1943–1970."
+          },
+          "target": "section-miriam"
+        },
+        {
+          "id": "ark",
+          "label": {
+            "en": "When the Ark Journeyed"
+          },
+          "blurb": {
+            "en": "Numbers 10:35–36 — two verses bracketed by inverted letters, which the Sages called “a book unto itself.” Three gilyonot across thirty years."
+          },
+          "target": "section-ark"
+        },
+        {
+          "id": "elders",
+          "label": {
+            "en": "The Elders & Eldad and Medad"
+          },
+          "blurb": {
+            "en": "Numbers 11:16–29 — the spirit spreads to seventy, and to two who stayed behind. Joshua bristles; Moses does not. 1946 and 1957."
+          },
+          "target": "section-elders"
+        },
+        {
+          "id": "cloud",
+          "label": {
+            "en": "The Cloud & the Trumpets"
+          },
+          "blurb": {
+            "en": "Numbers 9:15–10:10 — how Israel knew to move and to camp, and the silver trumpets that called and remembered. 1967 and 1969."
+          },
+          "target": "section-cloud"
+        }
+      ]
+    },
+    {
+      "id": "section-murmurers",
+      "title": {
+        "en": "The Murmurers"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:1, 4–6",
+        "he": "וַיְהִי הָעָם כְּמִתְאֹנְנִים רַע בְּאׇזְנֵי יְהֹוָה וַיִּשְׁמַע יְהֹוָה וַיִּחַר אַפּוֹ וַתִּבְעַר בָּם אֵשׁ יְהֹוָה וַתֹּאכַל בִּקְצֵה הַמַּחֲנֶה … וְהָאסַפְסֻף אֲשֶׁר בְּקִרְבּוֹ הִתְאַוּוּ תַּאֲוָה וַיָּשֻׁבוּ וַיִּבְכּוּ גַּם בְּנֵי יִשְׂרָאֵל וַיֹּאמְרוּ מִי יַאֲכִלֵנוּ בָּשָׂר זָכַרְנוּ אֶת הַדָּגָה אֲשֶׁר נֹאכַל בְּמִצְרַיִם חִנָּם אֵת הַקִּשֻּׁאִים וְאֵת הָאֲבַטִּחִים וְאֶת הֶחָצִיר וְאֶת הַבְּצָלִים וְאֶת הַשּׁוּמִים וְעַתָּה נַפְשֵׁנוּ יְבֵשָׁה אֵין כֹּל בִּלְתִּי אֶל הַמָּן עֵינֵינוּ",
+        "en": "The people took to complaining bitterly before the Lord. The Lord heard and was incensed: a fire of the Lord broke out against them, ravaging the outskirts of the camp. … The riffraff in their midst felt a gluttonous craving; and then the Israelites wept and said, “If only we had meat to eat! We remember the fish that we used to eat free in Egypt, the cucumbers, the melons, the leeks, the onions, and the garlic. Now our gullets are shriveled. There is nothing at all! Nothing but this manna to look to!”",
+        "words": {
+          "kemitonenim": {
+            "he": "כְּמִתְאֹנְנִים",
+            "en": "complaining bitterly"
+          },
+          "vayishma": {
+            "he": "וַיִּשְׁמַע יְהֹוָה וַיִּחַר אַפּוֹ",
+            "en": "The Lord heard and was incensed"
+          },
+          "miyaakhilenu": {
+            "he": "מִי יַאֲכִלֵנוּ בָּשָׂר",
+            "en": "If only we had meat to eat"
+          },
+          "chinam": {
+            "he": "בְּמִצְרַיִם חִנָּם",
+            "en": "free in Egypt"
+          },
+          "elhaman": {
+            "he": "אֶל הַמָּן עֵינֵינוּ",
+            "en": "this manna to look to"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "mi-1",
+          "type": "narration",
+          "text": {
+            "en": "Three days out from Sinai, the people begin to complain."
+          }
+        },
+        {
+          "id": "mi-2",
+          "type": "narration",
+          "text": {
+            "en": "The Torah does not even say what about. It only says they were “like complainers,” and that it was evil in the ears of the Lord."
+          },
+          "highlight": [
+            "kemitonenim",
+            "vayishma"
+          ]
+        },
+        {
+          "id": "mi-3",
+          "type": "narration",
+          "text": {
+            "en": "Then the craving: if only we had meat. We remember the fish we ate free in Egypt."
+          },
+          "highlight": [
+            "miyaakhilenu",
+            "chinam"
+          ]
+        },
+        {
+          "id": "mi-4",
+          "type": "narration",
+          "text": {
+            "en": "And the contempt for the gift that kept them alive: nothing at all — nothing but this manna."
+          },
+          "highlight": [
+            "elhaman"
+          ],
+          "effect": "glow"
+        },
+        {
+          "id": "mi-5",
+          "type": "narration",
+          "text": {
+            "en": "Nechama wrote ten gilyonot on this chapter — more than on any passage in the parsha. Below: three of her angles, across two decades."
+          }
+        }
+      ]
+    },
+    {
+      "id": "murmurers-fork",
+      "type": "decision",
+      "level": 1,
+      "prompt": {
+        "en": "Which of Nechama's angles on the murmurers?"
+      },
+      "branches": [
+        {
+          "id": "m-1942",
+          "label": {
+            "en": "1942 — What Was the Sin?"
+          },
+          "blurb": {
+            "en": "Her first treatment. What is a complaint “like” a complaint? The manna the people scorned and the Torah defended — and Moses begging to die."
+          },
+          "target": "murmurers-1942"
+        },
+        {
+          "id": "m-1951",
+          "label": {
+            "en": "1951 — The Quail"
+          },
+          "blurb": {
+            "en": "How could Moses of all people doubt that God could provide? Rabbi Akiva and Rabbi Shimon split — and the fish that “need no slaughter.”"
+          },
+          "target": "murmurers-1951"
+        },
+        {
+          "id": "m-1963",
+          "label": {
+            "en": "1963 — Taberah"
+          },
+          "blurb": {
+            "en": "Why did God hear the first complaint, but Moses the second? A late, close reading of a single word — and the force of one letter, the kaf."
+          },
+          "target": "murmurers-1963"
+        }
+      ]
+    },
+    {
+      "id": "murmurers-1942",
+      "title": {
+        "en": "1942 · What Was the Sin?"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:1, 6–7, 12, 15",
+        "he": "וַיְהִי הָעָם כְּמִתְאֹנְנִים רַע בְּאׇזְנֵי יְהֹוָה וַיִּשְׁמַע יְהֹוָה וַיִּחַר אַפּוֹ וַתִּבְעַר בָּם אֵשׁ יְהֹוָה וַתֹּאכַל בִּקְצֵה הַמַּחֲנֶה … וְעַתָּה נַפְשֵׁנוּ יְבֵשָׁה אֵין כֹּל בִּלְתִּי אֶל הַמָּן עֵינֵינוּ וְהַמָּן כִּזְרַע גַּד הוּא וְעֵינוֹ כְּעֵין הַבְּדֹלַח … הֶאָנֹכִי הָרִיתִי אֵת כׇּל הָעָם הַזֶּה אִם אָנֹכִי יְלִדְתִּיהוּ כִּי תֹאמַר אֵלַי שָׂאֵהוּ בְחֵיקֶךָ כַּאֲשֶׁר יִשָּׂא הָאֹמֵן אֶת הַיֹּנֵק עַל הָאֲדָמָה אֲשֶׁר נִשְׁבַּעְתָּ לַאֲבֹתָיו … וְאִם כָּכָה אַתְּ עֹשֶׂה לִּי הׇרְגֵנִי נָא הָרֹג אִם מָצָאתִי חֵן בְּעֵינֶיךָ וְאַל אֶרְאֶה בְּרָעָתִי",
+        "en": "The people took to complaining bitterly before the Lord. The Lord heard and was incensed: a fire of the Lord broke out against them, ravaging the outskirts of the camp. … Now our gullets are shriveled. There is nothing at all! Nothing but this manna to look to!” Now the manna was like coriander seed, and in color it was like bdellium. … Did I produce all this people, did I engender them, that You should say to me, ‘Carry them in your bosom as a caregiver carries an infant,’ to the land that You have promised on oath to their fathers? … If You would deal thus with me, kill me rather, I beg You, and let me see no more of my wretchedness!”",
+        "words": {
+          "kemitonenim": {
+            "he": "כְּמִתְאֹנְנִים",
+            "en": "complaining bitterly"
+          },
+          "elhaman": {
+            "he": "אֶל הַמָּן עֵינֵינוּ",
+            "en": "this manna to look to"
+          },
+          "vehaman": {
+            "he": "וְהַמָּן כִּזְרַע גַּד",
+            "en": "the manna was like coriander seed"
+          },
+          "haritti": {
+            "he": "הֶאָנֹכִי הָרִיתִי",
+            "en": "Did I produce"
+          },
+          "kakha": {
+            "he": "וְאִם כָּכָה אַתְּ עֹשֶׂה לִּי",
+            "en": "If You would deal thus with me"
+          },
+          "beraati": {
+            "he": "וְאַל אֶרְאֶה בְּרָעָתִי",
+            "en": "see no more of my wretchedness"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "m42-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תש״ב / 1942. Nechama's first sheet on the parsha, and she opens at the very first word of the trouble."
+          }
+        },
+        {
+          "id": "m42-2",
+          "type": "narration",
+          "text": {
+            "en": "First crux: the Torah says the people were “like complainers.” Like? What was the sin?"
+          },
+          "highlight": [
+            "kemitonenim"
+          ]
+        },
+        {
+          "id": "m42-3",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 11:1",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "אין מתאוננים אלא לשון עלילה — מבקשים עלילה האיך לפרוש מאחרי המקום, וכן הוא אומר בשמשון: ‏\"כִּי תֹאֲנָה הוּא מְבַקֵּשׁ\".",
+            "en": "“Mitonenim” means seeking a pretext: they were looking for a pretext to break away from following the Omnipresent — as it says of Samson, “he was seeking a pretext.”"
+          },
+          "highlight": [
+            "kemitonenim"
+          ],
+          "annotation": {
+            "en": "For Rashi the complaint is a cover story. They were not in pain; they wanted a reason to leave."
+          }
+        },
+        {
+          "id": "m42-4",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Ramban on Numbers 11:1",
+          "sourceLabel": {
+            "he": "רמב״ן",
+            "en": "Ramban"
+          },
+          "text": {
+            "he": "כי כאשר נתרחקו מהר סיני ובאו בתוך המדבר הגדול והנורא, היו מצטערים בעצמם... \"כמתאוננים\" כי היו מדברים במר נפשם כאשר יעשו הכואבים. והיה רע בעיני ה', שהיה להם ללכת אחריו בשמחה ובטוב לבב מרוב כל טובה אשר נתן להם.",
+            "en": "When they left Sinai and came into the great and terrible wilderness, they grieved within themselves — “like complainers,” speaking from bitterness of soul as people in pain do. And this was evil in God's eyes, for they ought to have followed Him with joy and a glad heart, from all the good He had given them."
+          },
+          "highlight": [
+            "kemitonenim"
+          ],
+          "annotation": {
+            "en": "Ramban reverses Rashi: the pain was real. The sin was not a lie — it was answering kindness with bitterness instead of joy."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "m42-5",
+          "type": "question",
+          "text": {
+            "en": "Two readings of one word: a pretext, or genuine pain? On Rashi's reading what is the offense — and on Ramban's, where exactly does it lie?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "kemitonenim"
+          ]
+        },
+        {
+          "id": "m42-6",
+          "type": "narration",
+          "text": {
+            "en": "Second crux: the people scorn the manna — and one verse later the Torah praises it."
+          },
+          "highlight": [
+            "elhaman",
+            "vehaman"
+          ]
+        },
+        {
+          "id": "m42-7",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 11:7",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "מי שאמר זו לא אמר זו. ישראל אומרים \"בִּלְתִּי אֶל הַמָּן עֵינֵינוּ\", והקדוש ברוך הוא הכתיב בתורה \"וְהַמָּן כִּזְרַע גַּד\"... כלומר: רְאו באי עולם על מה מתלוננים בני!",
+            "en": "The one who said this did not say that. Israel said, “nothing but this manna”; but the Holy One wrote in the Torah, “the manna was like coriander seed…” — as if to say: See, people of the world, what My children were complaining about!"
+          },
+          "highlight": [
+            "vehaman"
+          ],
+          "annotation": {
+            "en": "Rashi hears two speakers in two adjacent verses. The people's scorn, then God's rebuttal — printed back to back so the reader judges between them."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "m42-8",
+          "type": "commentary",
+          "source": "Rashbam",
+          "ref": "Rashbam on Numbers 11:7",
+          "sourceLabel": {
+            "he": "רשב״ם",
+            "en": "Rashbam"
+          },
+          "text": {
+            "he": "נראה קשה ויבש, ולכך היו אומרים \"ונפשנו יבשה\"... אבל לאחר טחינה היה טעמו כטעם לשד השמן. ולפיכך \"וישמע ה' ויחר אפו\" — שכשרוצים טוחנים אותו ונעשה כשמן, ואין מאכלם יבש.",
+            "en": "It looked hard and dry, so they said “our gullets are dried out.” But once ground, it tasted rich as cream. That is why “the Lord heard and was angry” — for if they wished, they ground it and it turned oily; their food was never dry at all."
+          },
+          "highlight": [
+            "vehaman"
+          ],
+          "annotation": {
+            "en": "Rashbam (Rashi's grandson, 12th-c. France) answers the same puzzle differently: the manna only seemed dry. Their complaint was not wicked — it was simply false."
+          }
+        },
+        {
+          "id": "m42-9",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: the manna defended, Moses breaks. He answers God as a mother who cannot carry the child she did not bear."
+          },
+          "highlight": [
+            "haritti"
+          ]
+        },
+        {
+          "id": "m42-10",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 11:15",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "\"וְאִם כָּכָה אַתְּ עֹשֶׂה לִּי\" — תשש כוחו של משה כנקבה, כשהראהו הקדוש ברוך הוא הפורענות שהוא עתיד להביא עליהם על זאת. אמר לפניו: אם כן, הרגני תחילה.",
+            "en": "“If You would deal thus with me” — the word ‘You’ is feminine: Moses' strength grew weak as a woman's, when the Holy One showed him the punishment He would bring upon them for this. He said: if so, kill me first."
+          },
+          "highlight": [
+            "kakha"
+          ],
+          "annotation": {
+            "en": "Rashi reads a feminine pronoun where we expect a masculine one. The grammar itself carries Moses' collapse: the leader, shown what is coming, asks to die before he sees it."
+          }
+        },
+        {
+          "id": "m42-11",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 11:15",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "\"וְאַל אֶרְאֶה בְּרָעָתִי\" — בְּרָעָתָם היה לו לכתוב, אלא שכינה הכתוב. וזה אחד מתיקוני סופרים בתורה.",
+            "en": "“Let me see no more of my wretchedness” — it should have said “their wretchedness,” but Scripture softened it. This is one of the scribal emendations in the Torah."
+          },
+          "highlight": [
+            "beraati"
+          ],
+          "annotation": {
+            "en": "Moses means the people's ruin, not his own. The verse euphemizes — turning their evil into his — to keep the harsh word off the nation."
+          }
+        },
+        {
+          "id": "m42-12",
+          "type": "question",
+          "text": {
+            "en": "Why does Scripture put the people's destruction into Moses' mouth as “my wretchedness” — and why does Rashi prefer the scribal-emendation reading over the plain sense?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "beraati"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "murmurers-1951",
+      "title": {
+        "en": "1951 · The Quail"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:4, 13, 21–22",
+        "he": "וְהָאסַפְסֻף אֲשֶׁר בְּקִרְבּוֹ הִתְאַוּוּ תַּאֲוָה וַיָּשֻׁבוּ וַיִּבְכּוּ גַּם בְּנֵי יִשְׂרָאֵל וַיֹּאמְרוּ מִי יַאֲכִלֵנוּ בָּשָׂר … מֵאַיִן לִי בָּשָׂר לָתֵת לְכׇל הָעָם הַזֶּה כִּי יִבְכּוּ עָלַי לֵאמֹר תְּנָה לָּנוּ בָשָׂר וְנֹאכֵלָה … וַיֹּאמֶר מֹשֶׁה שֵׁשׁ מֵאוֹת אֶלֶף רַגְלִי הָעָם אֲשֶׁר אָנֹכִי בְּקִרְבּוֹ וְאַתָּה אָמַרְתָּ בָּשָׂר אֶתֵּן לָהֶם וְאָכְלוּ חֹדֶשׁ יָמִים הֲצֹאן וּבָקָר יִשָּׁחֵט לָהֶם וּמָצָא לָהֶם אִם אֶת כׇּל דְּגֵי הַיָּם יֵאָסֵף לָהֶם וּמָצָא לָהֶם",
+        "en": "The riffraff in their midst felt a gluttonous craving; and then the Israelites wept and said, “If only we had meat to eat! … Where am I to get meat to give to all this people, when they whine before me and say, ‘Give us meat to eat!’ … But Moses said, “The people who are with me number six hundred thousand foot soldiers [alone]; yet You say, ‘I will give them enough meat to eat for a whole month.’ Could enough flocks and herds be slaughtered to suffice them? Or could all the fish of the sea be gathered for them to suffice them?”",
+        "words": {
+          "miyaakhilenu": {
+            "he": "מִי יַאֲכִלֵנוּ בָּשָׂר",
+            "en": "If only we had meat to eat"
+          },
+          "tenalanu": {
+            "he": "תְּנָה לָּנוּ בָשָׂר",
+            "en": "Give us meat to eat"
+          },
+          "sheshmeot": {
+            "he": "שֵׁשׁ מֵאוֹת אֶלֶף רַגְלִי",
+            "en": "six hundred thousand foot soldiers"
+          },
+          "yishachet": {
+            "he": "הֲצֹאן וּבָקָר יִשָּׁחֵט",
+            "en": "flocks and herds be slaughtered"
+          },
+          "dgeihayam": {
+            "he": "כׇּל דְּגֵי הַיָּם יֵאָסֵף",
+            "en": "all the fish of the sea be gathered"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "m51-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשי״א / 1951. The sheet she titles הַשְּׂלָו — the quail — and she begins with the words the people use, and the words they don't."
+          }
+        },
+        {
+          "id": "m51-2",
+          "type": "narration",
+          "text": {
+            "en": "First crux: the cry shifts. The people say “who will feed us meat”; Moses, repeating it to God, says “give us meat.”"
+          },
+          "highlight": [
+            "miyaakhilenu",
+            "tenalanu"
+          ]
+        },
+        {
+          "id": "m51-3",
+          "type": "narration",
+          "text": {
+            "en": "The same demand, but the grammar has hardened — from a wish into an order. Why does the cry change shape as it passes from the people, to Moses, to God?"
+          },
+          "highlight": [
+            "miyaakhilenu",
+            "tenalanu"
+          ]
+        },
+        {
+          "id": "m51-4",
+          "type": "question",
+          "text": {
+            "en": "Compare the three forms of the demand across the chapter. What does each change of wording reveal about who is speaking — and how they hear the complaint?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "miyaakhilenu",
+            "tenalanu"
+          ]
+        },
+        {
+          "id": "m51-5",
+          "type": "narration",
+          "text": {
+            "en": "Second crux — the one she returns to most. Moses doubts that God can supply meat for so many. Abarbanel asks the hard question:"
+          },
+          "highlight": [
+            "sheshmeot"
+          ]
+        },
+        {
+          "id": "m51-6",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Abarbanel on Numbers 11",
+          "sourceLabel": {
+            "he": "אברבנאל",
+            "en": "Abarbanel"
+          },
+          "text": {
+            "he": "איך לא האמין אדון הנביאים בדבר האלוקים ויכולת בורא עולם — הן הכה צור ויזובו מים והוריד המן? ואיך יצא מפי קדוש ה' כפירה כזאת בחוק היכולת האלוקית?",
+            "en": "How could the master of the prophets not believe in God's word and the Creator's power — He who struck the rock and water gushed, who brought down the manna? How could such a denial of divine power leave the mouth of God's holy one?"
+          },
+          "highlight": [
+            "sheshmeot"
+          ],
+          "annotation": {
+            "en": "Abarbanel (15th-c. Spain) sharpens the scandal: the question is not whether Moses was forgiven, but how Moses could doubt at all."
+          }
+        },
+        {
+          "id": "m51-7",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Sifrei / Rashi on Numbers 11:22",
+          "sourceLabel": {
+            "he": "ר׳ עקיבא ור׳ שמעון",
+            "en": "Rabbi Akiva & Rabbi Shimon"
+          },
+          "text": {
+            "he": "רבי עקיבא אומר: הכל כמשמעו — מי יספיק להם? ואיזו קשה, זו או \"שמעו נא המורים\"? רבי שמעון אומר: חס ושלום, לא עלתה על דעתו של אותו צדיק כך... אלא: ואחר כך תהרוג אומה גדולה כזו? וכי שבחך הוא זה?",
+            "en": "Rabbi Akiva says: take it literally — could enough be found for them? And which is worse, this or “Hear now, you rebels”? Rabbi Shimon says: God forbid — such a thought never entered that righteous man's mind. Rather Moses meant: and then You will kill so great a nation? Is that to Your praise?"
+          },
+          "highlight": [
+            "yishachet"
+          ],
+          "annotation": {
+            "en": "A real mahloket. Rabbi Akiva reads a genuine lapse of faith — worse, he says, than Moses' sin at the rock. Rabbi Shimon refuses: Moses never doubted; he was protesting the punishment to come."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "m51-8",
+          "type": "question",
+          "text": {
+            "en": "Whose Moses is yours — Rabbi Akiva's, who falters, or Rabbi Shimon's, who never doubts? What does each pay for its reading?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "sheshmeot",
+            "yishachet"
+          ]
+        },
+        {
+          "id": "m51-9",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: a single odd word. Of cattle the verse says “slaughtered”; of fish, “gathered.” The Talmud reads law out of the difference."
+          },
+          "highlight": [
+            "yishachet",
+            "dgeihayam"
+          ]
+        },
+        {
+          "id": "m51-10",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Chullin 27b",
+          "sourceLabel": {
+            "he": "חולין כ״ז.",
+            "en": "Chullin 27b"
+          },
+          "text": {
+            "he": "דגים — מנלן דלאו בני שחיטה נינהו? משום דכתיב \"הַצֹּאן וּבָקָר יִשָּׁחֵט... אִם אֶת כָּל דְּגֵי הַיָּם יֵאָסֵף\" — באסיפה בעלמא סגי להו.",
+            "en": "From where do we know that fish require no ritual slaughter? Because it is written, “flocks and herds be slaughtered… or all the fish of the sea be gathered” — mere gathering suffices for them."
+          },
+          "highlight": [
+            "dgeihayam"
+          ],
+          "annotation": {
+            "en": "The Gemara hears halakhah inside Moses' rhetorical despair: he says “gathered” of the fish, not “slaughtered,” because fish are not subject to slaughter at all."
+          }
+        },
+        {
+          "id": "m51-11",
+          "type": "question",
+          "text": {
+            "en": "But quail are birds, and birds do require slaughter — so why does the next passage also say the people “gathered” the quail? Resolve the Talmud's own difficulty."
+          },
+          "effect": "pulse",
+          "highlight": [
+            "dgeihayam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "murmurers-1963",
+      "title": {
+        "en": "1963 · Taberah"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:1, 10",
+        "he": "וַיְהִי הָעָם כְּמִתְאֹנְנִים רַע בְּאׇזְנֵי יְהֹוָה וַיִּשְׁמַע יְהֹוָה וַיִּחַר אַפּוֹ וַתִּבְעַר בָּם אֵשׁ יְהֹוָה וַתֹּאכַל בִּקְצֵה הַמַּחֲנֶה … וַיִּשְׁמַע מֹשֶׁה אֶת הָעָם בֹּכֶה לְמִשְׁפְּחֹתָיו אִישׁ לְפֶתַח אׇהֳלוֹ וַיִּחַר אַף יְהֹוָה מְאֹד וּבְעֵינֵי מֹשֶׁה רָע",
+        "en": "The people took to complaining bitterly before the Lord. The Lord heard and was incensed: a fire of the Lord broke out against them, ravaging the outskirts of the camp. … Moses heard the people weeping, every clan apart, at the entrance of each tent. The Lord was very angry, and Moses was distressed.",
+        "words": {
+          "vayehihaam": {
+            "he": "וַיְהִי הָעָם",
+            "en": "The people took"
+          },
+          "kemitonenim": {
+            "he": "כְּמִתְאֹנְנִים",
+            "en": "complaining bitterly"
+          },
+          "vayishmahashem": {
+            "he": "וַיִּשְׁמַע יְהֹוָה וַיִּחַר אַפּוֹ",
+            "en": "The Lord heard and was incensed"
+          },
+          "vayishmamoshe": {
+            "he": "וַיִּשְׁמַע מֹשֶׁה אֶת הָעָם בֹּכֶה",
+            "en": "Moses heard the people weeping"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "m63-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשכ״ג / 1963. Twenty-one years after her first sheet, she returns to the same chapter — and reads it slower than ever."
+          }
+        },
+        {
+          "id": "m63-2",
+          "type": "narration",
+          "text": {
+            "en": "First crux: of the first complaint the Torah says the Lord heard it. Of the second, that Moses heard it. Why the change of listener?"
+          },
+          "highlight": [
+            "vayishmahashem",
+            "vayishmamoshe"
+          ]
+        },
+        {
+          "id": "m63-3",
+          "type": "question",
+          "text": {
+            "en": "Why, at the murmuring, does it say “the Lord heard,” but at the weeping for meat, “Moses heard”? What shifts between the two scenes?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "vayishmahashem",
+            "vayishmamoshe"
+          ]
+        },
+        {
+          "id": "m63-4",
+          "type": "narration",
+          "text": {
+            "en": "Second crux: that elusive word again — “like complainers.” The Sifrei records the Tannaim splitting over its root."
+          },
+          "highlight": [
+            "kemitonenim"
+          ]
+        },
+        {
+          "id": "m63-5",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Sifrei Bamidbar 85",
+          "sourceLabel": {
+            "he": "ספרי",
+            "en": "Sifrei (the Tannaim)"
+          },
+          "text": {
+            "he": "ר' אליעזר אומר: אין \"כמתאוננים\" אלא כמתלהמים, וכן הוא אומר \"דברי נרגן כמתלהמים\". ר' יהודה אומר: כמדוים את עצמם. רבי אומר: \"כמתאוננים רע\" — אין רע אלא עבודה זרה.",
+            "en": "Rabbi Eliezer says: “mitonenim” means grumblers, as in “the words of a grumbler.” Rabbi Yehuda says: those who make themselves sick. Rabbi says: “complaining evil” — and “evil” means idolatry."
+          },
+          "highlight": [
+            "kemitonenim"
+          ],
+          "annotation": {
+            "en": "Three Tannaim, three roots: grumbling, self-affliction, idolatry. The whole later debate — Rashi, Ramban, Ibn Ezra — grows from choosing among them."
+          }
+        },
+        {
+          "id": "m63-6",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Ramban on Numbers 11:1",
+          "sourceLabel": {
+            "he": "רמב״ן",
+            "en": "Ramban"
+          },
+          "text": {
+            "he": "אמר ר' אברהם: מגזרת אָוֶן, שדברו דברי אָוֶן. ואינו נכון, כי למה יכסה הכתוב על חטאם ולא יגידנו כאשר עשה בכל המקומות?",
+            "en": "Ibn Ezra said: from the root “aven” (iniquity) — they spoke iniquitous words. But this is not correct: why would Scripture conceal their sin instead of telling it openly, as it does everywhere else?"
+          },
+          "highlight": [
+            "kemitonenim"
+          ],
+          "annotation": {
+            "en": "Ramban will not accept Ibn Ezra's reading precisely because it makes the verse coy. His own answer — pain, not pretext — is built to explain why the Torah is vague here and nowhere else."
+          }
+        },
+        {
+          "id": "m63-7",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: she narrows all the way down to one letter — the kaf of כְּמִתְאֹנְנִים, “like complainers.” What is it doing?"
+          },
+          "highlight": [
+            "kemitonenim"
+          ]
+        },
+        {
+          "id": "m63-8",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Shadal on Numbers 11:1",
+          "sourceLabel": {
+            "he": "שד״ל",
+            "en": "Shadal"
+          },
+          "text": {
+            "he": "ה\"כף\" עניינה תיכף ומיד שהיה זה היה גם זה. כמו \"וַיְהִי כְּמֵשִׁיב יָדוֹ וְהִנֵּה יָצָא אָחִיו\" — תכף שהשיב ידו יצא אחיו. אף כאן: תיכף שהתאוננו, מיד היו דבריהם רעים באזני ה'.",
+            "en": "The kaf means: the moment one thing happened, so did the other — as in “as he drew back his hand, out came his brother.” So here: the instant they complained, at once their words were evil in the ears of the Lord."
+          },
+          "highlight": [
+            "vayehihaam",
+            "vayishmahashem"
+          ],
+          "annotation": {
+            "en": "Shadal (19th-c. Italy) hears not “like” but “as soon as.” The kaf is not approximation — it is immediacy. No sooner did the murmur form than God heard it."
+          }
+        },
+        {
+          "id": "m63-9",
+          "type": "question",
+          "text": {
+            "en": "If the kaf means “as soon as,” the sin needs no softening — it was instantly heard. How does that reading differ from Ramban's, who needed the kaf to blur the offense?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "kemitonenim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-miriam",
+      "title": {
+        "en": "Miriam & the Uniqueness of Moses"
+      },
+      "primaryText": {
+        "ref": "Numbers 12:1–3",
+        "he": "וַתְּדַבֵּר מִרְיָם וְאַהֲרֹן בְּמֹשֶׁה עַל אֹדוֹת הָאִשָּׁה הַכֻּשִׁית אֲשֶׁר לָקָח כִּי אִשָּׁה כֻשִׁית לָקָח וַיֹּאמְרוּ הֲרַק אַךְ בְּמֹשֶׁה דִּבֶּר יְהֹוָה הֲלֹא גַּם בָּנוּ דִבֵּר וַיִּשְׁמַע יְהֹוָה וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד מִכֹּל הָאָדָם אֲשֶׁר עַל פְּנֵי הָאֲדָמָה",
+        "en": "Miriam and Aaron spoke against Moses because of the Cushite woman he had married: “He married a Cushite!” They said, “Has the Lord spoken only through Moses—and not through us as well?” the Lord heard it. Now Moses himself was very humble, more so than any other human being on earth.",
+        "words": {
+          "vatedaber": {
+            "he": "וַתְּדַבֵּר מִרְיָם וְאַהֲרֹן",
+            "en": "Miriam and Aaron spoke against Moses"
+          },
+          "hakushit": {
+            "he": "הָאִשָּׁה הַכֻּשִׁית",
+            "en": "the Cushite woman"
+          },
+          "harak": {
+            "he": "הֲרַק אַךְ בְּמֹשֶׁה",
+            "en": "only through Moses"
+          },
+          "anav": {
+            "he": "וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד",
+            "en": "Moses himself was very humble"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "mr-1",
+          "type": "narration",
+          "text": {
+            "en": "Miriam and Aaron speak against Moses — because of a Cushite woman."
+          },
+          "highlight": [
+            "vatedaber",
+            "hakushit"
+          ]
+        },
+        {
+          "id": "mr-2",
+          "type": "narration",
+          "text": {
+            "en": "And then the real grievance: has the Lord spoken only through Moses? Has He not spoken through us as well?"
+          },
+          "highlight": [
+            "harak"
+          ]
+        },
+        {
+          "id": "mr-3",
+          "type": "narration",
+          "text": {
+            "en": "Between the slander and God's answer, the Torah pauses to say one thing about Moses: he was the humblest man on earth."
+          },
+          "highlight": [
+            "anav"
+          ],
+          "effect": "glow"
+        },
+        {
+          "id": "mr-4",
+          "type": "narration",
+          "text": {
+            "en": "Nechama wrote seven gilyonot on this chapter. Three of her angles follow — on the sin, on the prophet, and on the brother who begged for mercy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "miriam-fork",
+      "type": "decision",
+      "level": 1,
+      "prompt": {
+        "en": "Which of Nechama's angles on Miriam and Moses?"
+      },
+      "branches": [
+        {
+          "id": "mr-1943",
+          "label": {
+            "en": "1943 — The Cushite Woman"
+          },
+          "blurb": {
+            "en": "Who was she — Zipporah, or a queen of Cush? The psychology of Miriam's sin, and why the Torah calls Moses humble in the same breath."
+          },
+          "target": "miriam-1943"
+        },
+        {
+          "id": "mr-1962",
+          "label": {
+            "en": "1962 — Why Were You Not Afraid?"
+          },
+          "blurb": {
+            "en": "God's rebuke, and the prophet like no other. Rashi turns the verse inside out; the Gemara counts Moses' three rewards; the Netziv hears mercy inside the anger."
+          },
+          "target": "miriam-1962"
+        },
+        {
+          "id": "mr-1966",
+          "label": {
+            "en": "1966 — Aaron's Plea"
+          },
+          "blurb": {
+            "en": "The most human leaf. Aaron, who cannot heal his sister, turns to the brother he wronged: let her not be as one dead. Half our own flesh."
+          },
+          "target": "miriam-1966"
+        }
+      ]
+    },
+    {
+      "id": "miriam-1943",
+      "title": {
+        "en": "1943 · The Cushite Woman"
+      },
+      "primaryText": {
+        "ref": "Numbers 12:1–3, 6, 8",
+        "he": "וַתְּדַבֵּר מִרְיָם וְאַהֲרֹן בְּמֹשֶׁה עַל אֹדוֹת הָאִשָּׁה הַכֻּשִׁית אֲשֶׁר לָקָח כִּי אִשָּׁה כֻשִׁית לָקָח וַיֹּאמְרוּ הֲרַק אַךְ בְּמֹשֶׁה דִּבֶּר יְהֹוָה הֲלֹא גַּם בָּנוּ דִבֵּר וַיִּשְׁמַע יְהֹוָה וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד מִכֹּל הָאָדָם אֲשֶׁר עַל פְּנֵי הָאֲדָמָה … וַיֹּאמֶר שִׁמְעוּ נָא דְבָרָי אִם יִהְיֶה נְבִיאֲכֶם יְהֹוָה בַּמַּרְאָה אֵלָיו אֶתְוַדָּע בַּחֲלוֹם אֲדַבֶּר בּוֹ … פֶּה אֶל פֶּה אֲדַבֶּר בּוֹ וּמַרְאֶה וְלֹא בְחִידֹת וּתְמֻנַת יְהֹוָה יַבִּיט וּמַדּוּעַ לֹא יְרֵאתֶם לְדַבֵּר בְּעַבְדִּי בְמֹשֶׁה",
+        "en": "Miriam and Aaron spoke against Moses because of the Cushite woman he had married: “He married a Cushite!” They said, “Has the Lord spoken only through Moses—and not through us as well?” the Lord heard it. Now Moses himself was very humble, more so than any other human being on earth. … “Hear these My words: When prophets of the Lord arise among you, I make Myself known to them in a vision, I speak with them in a dream. … With him I speak mouth to mouth, plainly and not in riddles, and he beholds the Lord’s likeness. How then did you not shrink from speaking against My servant Moses!”",
+        "words": {
+          "hakushit": {
+            "he": "הָאִשָּׁה הַכֻּשִׁית",
+            "en": "the Cushite woman"
+          },
+          "vatedaber": {
+            "he": "וַתְּדַבֵּר מִרְיָם וְאַהֲרֹן",
+            "en": "Miriam and Aaron spoke against Moses"
+          },
+          "anav": {
+            "he": "וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד",
+            "en": "Moses himself was very humble"
+          },
+          "bamareh": {
+            "he": "בַּמַּרְאָה אֵלָיו אֶתְוַדָּע",
+            "en": "I make Myself known to them in a vision"
+          },
+          "pehelpeh": {
+            "he": "פֶּה אֶל פֶּה אֲדַבֶּר בּוֹ",
+            "en": "I speak mouth to mouth"
+          },
+          "temunat": {
+            "he": "וּתְמֻנַת יְהֹוָה יַבִּיט",
+            "en": "he beholds the Lord’s likeness"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "mr43-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תש״ג / 1943. Her first sheet on the chapter, and she opens with the question the commentators cannot agree on: who was the Cushite woman?"
+          },
+          "highlight": [
+            "hakushit"
+          ]
+        },
+        {
+          "id": "mr43-2",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 12:1",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "\"האשה הכשית\" — מגיד שהכל מודים ביופייה כשם שהכל מודים בשחרותו של כושי. \"על אודות האשה\" — על אודות גירושיה. מה שכולן נאות במעשיהן, וזאת נאה בכל.",
+            "en": "“The Cushite woman” — this tells us that all acknowledged her beauty, just as all acknowledge the blackness of a Cushite. “Because of the woman” — because of her being divorced. This woman was lovely in every respect."
+          },
+          "highlight": [
+            "hakushit"
+          ],
+          "annotation": {
+            "en": "For Rashi (following the Sifrei) the Cushite is Zipporah, called “Cushite” for her beauty, and the grievance is that Moses had separated from her."
+          }
+        },
+        {
+          "id": "mr43-3",
+          "type": "commentary",
+          "source": "Rashbam",
+          "ref": "Rashbam on Numbers 12:1",
+          "sourceLabel": {
+            "he": "רשב״ם",
+            "en": "Rashbam"
+          },
+          "text": {
+            "he": "כדכתיב בדברי הימים דמשה: רבנו מלך היה מארץ כוש ארבעים שנה ולקח מלכה אחת ולא שכב עמה. והם לא ידעו כשדיברו בו שלא נזקק לה. שאם בשביל צפורה דיברו, מה צורך לפרש \"כי אשה כושית לקח\"?",
+            "en": "As told in the Chronicle of Moses: he reigned over the land of Cush forty years and took a queen but never lay with her. Miriam and Aaron did not know he had kept apart from her. For if they spoke about Zipporah, why would the verse need to say “he had married a Cushite woman”?"
+          },
+          "highlight": [
+            "hakushit"
+          ],
+          "annotation": {
+            "en": "Rashbam breaks with his grandfather Rashi: the Cushite is a literal Cushite — an African queen Moses married and never touched — and the plain sense, he argues, demands it."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "mr43-4",
+          "type": "question",
+          "text": {
+            "en": "What exactly did Miriam accuse Moses of — neglecting Zipporah, or marrying a foreigner? And how does each reading account for the verse repeating “he had married a Cushite woman”?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "hakushit",
+            "vatedaber"
+          ]
+        },
+        {
+          "id": "mr43-5",
+          "type": "narration",
+          "text": {
+            "en": "Second crux: not what Miriam said, but why she said it. Nechama reaches for a moralist of the soul."
+          },
+          "highlight": [
+            "vatedaber"
+          ]
+        },
+        {
+          "id": "mr43-6",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Chovot HaLevavot, Yichud HaMaaseh 5",
+          "sourceLabel": {
+            "he": "חובות הלבבות",
+            "en": "Chovot HaLevavot"
+          },
+          "text": {
+            "he": "אם יהיה בחבריך מי שיש לו יתרון עליך בעבודת האל ומעשהו טוב ממעשיך, יסיתך היצר בו ויאמר לך: ...השיא עליו וקנא בו, וחקור על מומיו, ואם תוכל להוציא עליו דיבת שקר כדי להפחית שמו — עשה! ...וכבר ידעת מה שאירע את מרים.",
+            "en": "If among your companions there is one who surpasses you in the service of God, the evil impulse will incite you against him: envy him, hunt for his faults, and if you can spread a false rumor to diminish his name — do it! And you already know what happened to Miriam."
+          },
+          "highlight": [
+            "vatedaber"
+          ],
+          "annotation": {
+            "en": "Bachya ibn Pakuda (11th-c. Spain) names the mechanism: slander is envy of the one who stands closer to God. Miriam's sin is the soul's reflex against a holier sibling."
+          }
+        },
+        {
+          "id": "mr43-7",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: why, of all moments, does the Torah call Moses humble here?"
+          },
+          "highlight": [
+            "anav"
+          ]
+        },
+        {
+          "id": "mr43-8",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Ramban on Numbers 12:3",
+          "sourceLabel": {
+            "he": "רמב״ן",
+            "en": "Ramban"
+          },
+          "text": {
+            "he": "להגיד כי השם קינא לו בעבור ענוותנותו, כי הוא לא יענה על ריב לעולם אף אם ידע... אלא שכבש משה על הדבר, יזכיר ענוותנותו שסבל ולא ענם, והשם קינא לו.",
+            "en": "To tell us that God grew jealous on his behalf because of his humility — for Moses would never answer a quarrel, even when he knew of it. He suppressed the matter; the verse records the humility with which he bore it and did not answer them, and so God took up his cause."
+          },
+          "highlight": [
+            "anav"
+          ],
+          "annotation": {
+            "en": "The note on Moses' humility is not a digression. It explains why God Himself had to defend him: Moses was too humble to defend himself."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "mr43-9",
+          "type": "narration",
+          "text": {
+            "en": "And God's defense names the difference between Moses and every other prophet — in a vision, in a dream, but with Moses, mouth to mouth."
+          },
+          "highlight": [
+            "bamareh",
+            "pehelpeh"
+          ]
+        },
+        {
+          "id": "mr43-10",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Mishneh Torah, Yesodei HaTorah 7:6",
+          "sourceLabel": {
+            "he": "רמב״ם",
+            "en": "Rambam"
+          },
+          "text": {
+            "he": "כל הנביאים אין רואין מראה הנבואה אלא בחלום בחזיון לילה... אבל משה רבנו — \"פה אל פה אדבר בו\", בלא חידה ובלא משל, אלא רואה הדבר על בוריו.",
+            "en": "All the prophets see their vision only in a dream, in a night-vision… but of Moses our teacher it says, “mouth to mouth I speak with him,” without riddle and without parable — he beholds the matter in its clarity."
+          },
+          "highlight": [
+            "pehelpeh",
+            "temunat"
+          ],
+          "annotation": {
+            "en": "Maimonides (12th c.) makes the grammatical contrast a doctrine: every other prophecy is mediated, dimmed, dreamlike. Moses alone receives it waking and direct. That is what Miriam failed to grasp."
+          }
+        },
+        {
+          "id": "mr43-11",
+          "type": "question",
+          "text": {
+            "en": "What is the difference between “in a vision” and “mouth to mouth” — and why does Miriam's mistake about it cost her so much?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "bamareh",
+            "pehelpeh",
+            "temunat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miriam-1962",
+      "title": {
+        "en": "1962 · Why Were You Not Afraid?"
+      },
+      "primaryText": {
+        "ref": "Numbers 12:6, 8–9",
+        "he": "וַיֹּאמֶר שִׁמְעוּ נָא דְבָרָי אִם יִהְיֶה נְבִיאֲכֶם יְהֹוָה בַּמַּרְאָה אֵלָיו אֶתְוַדָּע בַּחֲלוֹם אֲדַבֶּר בּוֹ … פֶּה אֶל פֶּה אֲדַבֶּר בּוֹ וּמַרְאֶה וְלֹא בְחִידֹת וּתְמֻנַת יְהֹוָה יַבִּיט וּמַדּוּעַ לֹא יְרֵאתֶם לְדַבֵּר בְּעַבְדִּי בְמֹשֶׁה וַיִּחַר אַף יְהֹוָה בָּם וַיֵּלַךְ",
+        "en": "“Hear these My words: When prophets of the Lord arise among you, I make Myself known to them in a vision, I speak with them in a dream. … With him I speak mouth to mouth, plainly and not in riddles, and he beholds the Lord’s likeness. How then did you not shrink from speaking against My servant Moses!” Still incensed with them, the Lord departed.",
+        "words": {
+          "bamareh": {
+            "he": "בַּמַּרְאָה אֵלָיו אֶתְוַדָּע",
+            "en": "I make Myself known to them in a vision"
+          },
+          "temunat": {
+            "he": "וּתְמֻנַת יְהֹוָה יַבִּיט",
+            "en": "he beholds the Lord’s likeness"
+          },
+          "madua": {
+            "he": "וּמַדּוּעַ לֹא יְרֵאתֶם",
+            "en": "How then did you not shrink"
+          },
+          "vayichar": {
+            "he": "וַיִּחַר אַף יְהֹוָה בָּם וַיֵּלַךְ",
+            "en": "Still incensed with them, the Lord departed"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "mr62-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשכ״ב / 1962. She names this sheet after God's rebuke: “and why were you not afraid to speak against My servant, against Moses?”"
+          },
+          "highlight": [
+            "madua"
+          ]
+        },
+        {
+          "id": "mr62-2",
+          "type": "narration",
+          "text": {
+            "en": "First crux: Rashi will not let the verse stay in the first person. God says “I make Myself known to him in a vision” — Rashi rewrites it."
+          },
+          "highlight": [
+            "bamareh"
+          ]
+        },
+        {
+          "id": "mr62-3",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 12:6",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "\"ה' במראה אליו אתודע\" — שכינת שמי אינה נגלית עליו באספקלריא המאירה, אלא בחלום וחזיון.",
+            "en": "“The Lord — in a vision I make Myself known to him”: the Presence of My Name is not revealed to him in the clear glass, but only in a dream and a vision."
+          },
+          "highlight": [
+            "bamareh"
+          ],
+          "annotation": {
+            "en": "Rashi turns the verse's positive, first-person statement into a negative, third-person one: not “I reveal Myself,” but “My Presence does not appear except dimly.” The grade of ordinary prophecy is defined by what it lacks."
+          }
+        },
+        {
+          "id": "mr62-4",
+          "type": "question",
+          "text": {
+            "en": "Why does Rashi recast God's plain “I make Myself known to him” as “My Presence is not revealed except in a dream”? What does the negative form add?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "bamareh"
+          ]
+        },
+        {
+          "id": "mr62-5",
+          "type": "narration",
+          "text": {
+            "en": "Second crux: and Moses' reward — that he beholds the Lord's likeness. The Gemara hears in it a measure-for-measure."
+          },
+          "highlight": [
+            "temunat"
+          ]
+        },
+        {
+          "id": "mr62-6",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Berakhot 7a",
+          "sourceLabel": {
+            "he": "ברכות ז.",
+            "en": "Berakhot 7a"
+          },
+          "text": {
+            "he": "אמר ר' שמואל בר נחמני אמר ר' יונתן: בשכר שלושה זכה לשלושה. בשכר \"וַיַּסְתֵּר מֹשֶׁה פָּנָיו\" זכה לקלסתר פנים; בשכר \"כִּי יָרֵא\" זכה ל\"וַיִּרְאוּ מִגֶּשֶׁת אֵלָיו\"; בשכר \"מֵהַבִּיט\" זכה ל\"וּתְמֻנַת ה' יַבִּיט\".",
+            "en": "Rabbi Yonatan said: as a reward for three, he merited three. Because “Moses hid his face,” he merited the radiant face; because “he was afraid,” he merited that “they were afraid to approach him”; because he “would not gaze,” he merited “he beholds the likeness of the Lord.”"
+          },
+          "highlight": [
+            "temunat"
+          ],
+          "annotation": {
+            "en": "At the burning bush Moses looked away in awe. Here, decades later, that restraint is repaid: the one who would not gaze is the one permitted to behold."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "mr62-7",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: God is angry — and then He leaves. The Netziv reads the order of the words."
+          },
+          "highlight": [
+            "vayichar"
+          ]
+        },
+        {
+          "id": "mr62-8",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Haamek Davar on Numbers 12:9",
+          "sourceLabel": {
+            "he": "העמק דבר",
+            "en": "Haamek Davar (Netziv)"
+          },
+          "text": {
+            "he": "\"וילך\" — חרון אף הלך כרגע, והיה העונש לאחר שהלך החרון. דאילו היה מעניש בחרון אף, לא היה משתייר חס ושלום שריד. אלא כבש חרונו, ואחַר שהלך, העניש את מרים.",
+            "en": "“And He departed” — the burning anger passed in a moment, and the punishment came only after the anger had gone. For had He punished in the heat of anger, no remnant would have survived. Rather He restrained His wrath, and only after it had passed did He punish Miriam."
+          },
+          "highlight": [
+            "vayichar"
+          ],
+          "annotation": {
+            "en": "The Netziv (19th-c. Volozhin) hears mercy in the sequence. God lets the anger leave first; the punishment that follows is measured, not furious. Even the rebuke is restrained."
+          }
+        },
+        {
+          "id": "mr62-9",
+          "type": "question",
+          "text": {
+            "en": "Why does the verse say God's anger flared and then “He departed” — before any punishment? What does the Netziv read into that gap?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "vayichar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miriam-1966",
+      "title": {
+        "en": "1966 · Aaron's Plea"
+      },
+      "primaryText": {
+        "ref": "Numbers 12:10–12",
+        "he": "וְהֶעָנָן סָר מֵעַל הָאֹהֶל וְהִנֵּה מִרְיָם מְצֹרַעַת כַּשָּׁלֶג וַיִּפֶן אַהֲרֹן אֶל מִרְיָם וְהִנֵּה מְצֹרָעַת וַיֹּאמֶר אַהֲרֹן אֶל מֹשֶׁה בִּי אֲדֹנִי אַל נָא תָשֵׁת עָלֵינוּ חַטָּאת אֲשֶׁר נוֹאַלְנוּ וַאֲשֶׁר חָטָאנוּ אַל נָא תְהִי כַּמֵּת אֲשֶׁר בְּצֵאתוֹ מֵרֶחֶם אִמּוֹ וַיֵּאָכֵל חֲצִי בְשָׂרוֹ",
+        "en": "As the cloud withdrew from the Tent, there was Miriam stricken with snow-white scales! When Aaron turned toward Miriam, he saw that she was stricken with scales. And Aaron said to Moses, “O my lord, account not to us the sin that we committed in our folly. Let her not be like a stillbirth that emerges from its mother’s womb with half its flesh eaten away!”",
+        "words": {
+          "sarmeal": {
+            "he": "וְהֶעָנָן סָר מֵעַל הָאֹהֶל",
+            "en": "the cloud withdrew from the Tent"
+          },
+          "biadoni": {
+            "he": "בִּי אֲדֹנִי",
+            "en": "O my lord"
+          },
+          "noalnu": {
+            "he": "אֲשֶׁר נוֹאַלְנוּ וַאֲשֶׁר חָטָאנוּ",
+            "en": "the sin that we committed in our folly"
+          },
+          "kamet": {
+            "he": "אַל נָא תְהִי כַּמֵּת",
+            "en": "Let her not be like a stillbirth"
+          },
+          "chatzibesaro": {
+            "he": "וַיֵּאָכֵל חֲצִי בְשָׂרוֹ",
+            "en": "with half its flesh eaten away"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "mr66-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשכ״ו / 1966. Her late sheet, and the most human. The cloud lifts; Miriam is leprous; and Aaron — who cannot heal her — turns to the brother they wronged."
+          },
+          "highlight": [
+            "sarmeal"
+          ]
+        },
+        {
+          "id": "mr66-2",
+          "type": "narration",
+          "text": {
+            "en": "First crux: Aaron's opening word. “Bi adoni” — literally, “in me, my lord.” The Alshekh refuses to smooth it over."
+          },
+          "highlight": [
+            "biadoni"
+          ]
+        },
+        {
+          "id": "mr66-3",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Alshekh on Numbers 12:11",
+          "sourceLabel": {
+            "he": "אלשיך",
+            "en": "Alshekh"
+          },
+          "text": {
+            "he": "הנה בבואי לבקש על אחותי ואני גם כן חטאתי, איך אבקש על חבוש להתירו טרם אתיר עצמי? לזה אמר: \"בי\" — בקרבי החטא; ואל נא תהי כמת, שהמצורע חשוב כמת, וזה על כבודך.",
+            "en": "When I come to plead for my sister, I too have sinned — how can I beg release for a prisoner before freeing myself? Therefore he said: “bi” — the fault is within me; and let her not be as one dead, for the leper is reckoned as dead, and this touches your own honor."
+          },
+          "highlight": [
+            "biadoni",
+            "noalnu"
+          ],
+          "annotation": {
+            "en": "The Alshekh (16th-c. Safed) hears Aaron confessing first. “In me” the sin lies too — he pleads for Miriam as a fellow offender, not a clean advocate."
+          }
+        },
+        {
+          "id": "mr66-4",
+          "type": "narration",
+          "text": {
+            "en": "Second crux: Aaron says the stillbirth comes “from its mother's womb” and eats “half its flesh.” Whose mother? Whose flesh? Rashi catches the evasion."
+          },
+          "highlight": [
+            "kamet",
+            "chatzibesaro"
+          ]
+        },
+        {
+          "id": "mr66-5",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 12:12",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "\"מרחם אמו\" — אִמֵּנוּ היה לו לומר, אלא שכינה הכתוב. וכן \"חצי בשרו\" — בשרנו היה לו לומר, אלא שכינה הכתוב. מאחר שיצאה מרחם אמנו, הוא לנו כאילו נאכל חצי בשרנו.",
+            "en": "“From its mother's womb” — it should have said “our mother,” but Scripture softened it. So too “half its flesh” — it should have said “our flesh,” but Scripture softened it. Since she came from our mother's womb, it is to us as though half our own flesh were consumed."
+          },
+          "highlight": [
+            "chatzibesaro"
+          ],
+          "annotation": {
+            "en": "Aaron means: she is our sister, half of us. But the words that would say so — “our mother,” “our flesh,” devoured — are too ominous to speak of Aaron and Moses, so the verse veils them in the third person."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "mr66-6",
+          "type": "commentary",
+          "source": "Ibn Ezra",
+          "ref": "Ibn Ezra on Numbers 12:12",
+          "sourceLabel": {
+            "he": "אבן עזרא",
+            "en": "Ibn Ezra"
+          },
+          "text": {
+            "he": "אל נא תהי אחותנו כנֵפֶל המת — כאשר יצא מבטן אמו נאכל חצי בשרו, וכן בשר המצורע. ואין צורך לתיקון סופרים.",
+            "en": "Let our sister not be like a stillborn that has died — whose flesh is half consumed as it leaves the womb, like the flesh of the leper. And there is no need for any scribal emendation."
+          },
+          "highlight": [
+            "kamet"
+          ],
+          "annotation": {
+            "en": "Ibn Ezra answers Rashi flatly: read it as a stillbirth and the verse needs no softening at all. The leprous flesh simply resembles the half-formed body of a nefel. No euphemism required."
+          }
+        },
+        {
+          "id": "mr66-7",
+          "type": "question",
+          "text": {
+            "en": "Does the verse veil “our mother” and “our flesh” out of dread — Rashi — or is it a plain image of a stillbirth needing no veil — Ibn Ezra? What is at stake in the choice?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "kamet",
+            "chatzibesaro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-ark",
+      "title": {
+        "en": "When the Ark Journeyed"
+      },
+      "primaryText": {
+        "ref": "Numbers 10:35–36",
+        "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן וַיֹּאמֶר מֹשֶׁה קוּמָה יְהֹוָה וְיָפֻצוּ אֹיְבֶיךָ וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶיךָ וּבְנֻחֹה יֹאמַר שׁוּבָה יְהֹוָה רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+        "en": "When the Ark set out, Moses would say: Arise, O Lord! May Your enemies be scattered, and may Your foes flee before You! And when it came to rest, he would say: Return, O Lord, to the myriads and thousands of Israel!",
+        "words": {
+          "binsoa": {
+            "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן",
+            "en": "When the Ark set out"
+          },
+          "kuma": {
+            "he": "קוּמָה יְהֹוָה",
+            "en": "Arise, O Lord"
+          },
+          "oyveicha": {
+            "he": "וְיָפֻצוּ אֹיְבֶיךָ",
+            "en": "May Your enemies be scattered"
+          },
+          "mesaneicha": {
+            "he": "וְיָנֻסוּ מְשַׂנְאֶיךָ",
+            "en": "may Your foes flee"
+          },
+          "shuva": {
+            "he": "שׁוּבָה יְהֹוָה",
+            "en": "Return, O Lord"
+          },
+          "rivevot": {
+            "he": "רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+            "en": "the myriads and thousands of Israel"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "ar-1",
+          "type": "narration",
+          "text": {
+            "en": "Two verses. When the Ark set out, Moses said: Arise, O Lord, and let Your enemies scatter."
+          },
+          "highlight": [
+            "binsoa",
+            "kuma",
+            "oyveicha"
+          ]
+        },
+        {
+          "id": "ar-2",
+          "type": "narration",
+          "text": {
+            "en": "And when it rested: Return, O Lord, to the myriads and thousands of Israel."
+          },
+          "highlight": [
+            "shuva",
+            "rivevot"
+          ]
+        },
+        {
+          "id": "ar-3",
+          "type": "narration",
+          "text": {
+            "en": "In the Torah scroll these two verses are bracketed by inverted letters — two reversed nuns. The Sages said they are a book unto themselves, set down out of place."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "ar-4",
+          "type": "narration",
+          "text": {
+            "en": "Nechama returned to these six words three times across thirty years, finding a different question in them each decade."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ark-fork",
+      "type": "decision",
+      "level": 1,
+      "prompt": {
+        "en": "Which of Nechama's angles on the Ark verses?"
+      },
+      "branches": [
+        {
+          "id": "ar-1945",
+          "label": {
+            "en": "1945 — Why Is It Here?"
+          },
+          "blurb": {
+            "en": "The inverted nuns. Rashi: a marker that this passage is out of place. Ramban objects — and asks what Rashi cannot answer. And what does it mean for God to “arise”?"
+          },
+          "target": "ark-1945"
+        },
+        {
+          "id": "ar-1956",
+          "label": {
+            "en": "1956 — The King and His Friend"
+          },
+          "blurb": {
+            "en": "Who leads whom? Moses says “Arise” — yet they journeyed “by the word of the Lord.” A parable resolves it. And whose enemies are God's enemies?"
+          },
+          "target": "ark-1956"
+        },
+        {
+          "id": "ar-1971",
+          "label": {
+            "en": "1971 — A Book unto Itself"
+          },
+          "blurb": {
+            "en": "Her last word on the passage. Hirsch reads “the myriads of Israel” not as a number but as a promise — and the small book points to the end of days."
+          },
+          "target": "ark-1971"
+        }
+      ]
+    },
+    {
+      "id": "ark-1945",
+      "title": {
+        "en": "1945 · Why Is It Here?"
+      },
+      "primaryText": {
+        "ref": "Numbers 10:35–36",
+        "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן וַיֹּאמֶר מֹשֶׁה קוּמָה יְהֹוָה וְיָפֻצוּ אֹיְבֶיךָ וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶיךָ וּבְנֻחֹה יֹאמַר שׁוּבָה יְהֹוָה רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+        "en": "When the Ark set out, Moses would say: Arise, O Lord! May Your enemies be scattered, and may Your foes flee before You! And when it came to rest, he would say: Return, O Lord, to the myriads and thousands of Israel!",
+        "words": {
+          "binsoa": {
+            "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן",
+            "en": "When the Ark set out"
+          },
+          "kuma": {
+            "he": "קוּמָה יְהֹוָה",
+            "en": "Arise, O Lord"
+          },
+          "oyveicha": {
+            "he": "וְיָפֻצוּ אֹיְבֶיךָ",
+            "en": "May Your enemies be scattered"
+          },
+          "mesaneicha": {
+            "he": "וְיָנֻסוּ מְשַׂנְאֶיךָ",
+            "en": "may Your foes flee"
+          },
+          "shuva": {
+            "he": "שׁוּבָה יְהֹוָה",
+            "en": "Return, O Lord"
+          },
+          "rivevot": {
+            "he": "רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+            "en": "the myriads and thousands of Israel"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "ar45-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תש״ה / 1945. She begins where the eye begins — with the two inverted nuns that fence these verses off from the text around them."
+          },
+          "highlight": [
+            "binsoa"
+          ]
+        },
+        {
+          "id": "ar45-2",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 10:35",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "עשה לו סימניות מלפניו ומלאחריו, לומר שאין זה מקומו. ולמה נכתב כאן? כדי להפסיק בין פורענות לפורענות.",
+            "en": "He made marks for it before and after, to say that this is not its place. And why was it written here? To make a break between one punishment and another."
+          },
+          "highlight": [
+            "binsoa"
+          ],
+          "annotation": {
+            "en": "Rashi (from the Talmud, Shabbat 116a): the passage is deliberately out of order, inserted as a divider between two stories of punishment so they would not stand three in a row."
+          }
+        },
+        {
+          "id": "ar45-3",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Ramban on Numbers 10:35",
+          "sourceLabel": {
+            "he": "רמב״ן",
+            "en": "Ramban"
+          },
+          "text": {
+            "he": "ולא פירש לנו הרב מה הפורענות הזו... אבל עניין המדרש: שנסעו מהר סיני בשמחה כתינוק הבורח מבית הספר, אמרו שמא ירבה ויתן לנו מצוות. וזהו \"וַיִּסְעוּ מֵהַר ה'\" — הפורענות הראשונה.",
+            "en": "But the master did not explain to us what this first punishment was… The true sense of the midrash: they journeyed from Sinai with joy, like a child fleeing school, saying, perhaps He will give us more commandments. That is “they journeyed from the mountain of the Lord” — the first punishment."
+          },
+          "highlight": [
+            "binsoa"
+          ],
+          "annotation": {
+            "en": "Ramban presses Rashi: which punishment precedes our passage? His own answer — they fled Sinai gladly, as from a burden — turns a journey into the first sin, the one the divider conceals."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "ar45-4",
+          "type": "question",
+          "text": {
+            "en": "What are the two punishments this passage divides — and why does Ramban find Rashi's account of the first one wanting?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "binsoa"
+          ]
+        },
+        {
+          "id": "ar45-5",
+          "type": "narration",
+          "text": {
+            "en": "Then the words themselves. “Arise, O Lord.” What can it mean for God to rise?"
+          },
+          "highlight": [
+            "kuma"
+          ]
+        },
+        {
+          "id": "ar45-6",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Moreh Nevukhim I:12",
+          "sourceLabel": {
+            "he": "רמב״ם",
+            "en": "Rambam"
+          },
+          "text": {
+            "he": "המסכים לעשות דבר יתעורר לעשותו בקימה. נאמר לכל מי שיתעורר לאיזה עניין שהוא \"קם\"... והושאל זה לעבר גזרת האל על עם שהתחייבו העונש. לא שיש לו קימה או ישיבה — חלילה לו מהם!",
+            "en": "One who resolves to do a thing rouses himself to it by rising. So of anyone who stirs to some matter it is said that he “rose”… and this is borrowed to mean the carrying-out of God's decree against a people who deserve punishment. Not that He has any rising or sitting — far be it from Him!"
+          },
+          "highlight": [
+            "kuma"
+          ],
+          "annotation": {
+            "en": "Maimonides reads “Arise” as pure metaphor: not a body standing, but a resolve enacted. To say God “rises” is to say His judgment is now set in motion."
+          }
+        },
+        {
+          "id": "ar45-7",
+          "type": "narration",
+          "text": {
+            "en": "And the enemies. The Lord has no enemies — so whose flight is Moses praying for?"
+          },
+          "highlight": [
+            "oyveicha",
+            "mesaneicha"
+          ]
+        },
+        {
+          "id": "ar45-8",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Sifrei Bamidbar 84",
+          "sourceLabel": {
+            "he": "ספרי",
+            "en": "Sifrei"
+          },
+          "text": {
+            "he": "וכי יש שונאים לפני מי שאמר והיה העולם? אלא מגיד הכתוב, שכל מי שקם על ישראל כאילו קם על המקום.",
+            "en": "And are there enemies before the One who spoke and the world came to be? Rather Scripture teaches: whoever rises against Israel, it is as though he rose against the Omnipresent."
+          },
+          "highlight": [
+            "oyveicha",
+            "mesaneicha"
+          ],
+          "annotation": {
+            "en": "The Sifrei dissolves the problem and deepens it: God needs no protection. The “enemies” are Israel's — and to hate Israel is to hate the One who made the world."
+          }
+        },
+        {
+          "id": "ar45-9",
+          "type": "question",
+          "text": {
+            "en": "If God has no enemies, what is Moses asking when the Ark sets out? And what does it mean that Israel's foes are named as God's?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "oyveicha",
+            "mesaneicha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ark-1956",
+      "title": {
+        "en": "1956 · The King and His Friend"
+      },
+      "primaryText": {
+        "ref": "Numbers 10:35–36",
+        "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן וַיֹּאמֶר מֹשֶׁה קוּמָה יְהֹוָה וְיָפֻצוּ אֹיְבֶיךָ וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶיךָ וּבְנֻחֹה יֹאמַר שׁוּבָה יְהֹוָה רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+        "en": "When the Ark set out, Moses would say: Arise, O Lord! May Your enemies be scattered, and may Your foes flee before You! And when it came to rest, he would say: Return, O Lord, to the myriads and thousands of Israel!",
+        "words": {
+          "binsoa": {
+            "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן",
+            "en": "When the Ark set out"
+          },
+          "kuma": {
+            "he": "קוּמָה יְהֹוָה",
+            "en": "Arise, O Lord"
+          },
+          "oyveicha": {
+            "he": "וְיָפֻצוּ אֹיְבֶיךָ",
+            "en": "May Your enemies be scattered"
+          },
+          "mesaneicha": {
+            "he": "וְיָנֻסוּ מְשַׂנְאֶיךָ",
+            "en": "may Your foes flee"
+          },
+          "shuva": {
+            "he": "שׁוּבָה יְהֹוָה",
+            "en": "Return, O Lord"
+          },
+          "rivevot": {
+            "he": "רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+            "en": "the myriads and thousands of Israel"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "ar56-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשט״ז / 1956. She sets two verses against each other: Moses says “Arise, O Lord” — yet elsewhere Israel journeys only “by the word of the Lord.” Who leads whom?"
+          },
+          "highlight": [
+            "kuma"
+          ]
+        },
+        {
+          "id": "ar56-2",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Sifrei Bamidbar (Beha'alotcha)",
+          "sourceLabel": {
+            "he": "ספרי",
+            "en": "Sifrei"
+          },
+          "text": {
+            "he": "כתוב אחד אומר \"וַיֹּאמֶר מֹשֶׁה קוּמָה ה'\", וכתוב אחד אומר \"עַל פִּי ה' יִסְעוּ\" — כיצד? משל למלך שהיה מהלך בדרך ואוהבו עמו: כשהוא נוסע אומר, איני נוסע עד שיאמר אוהבי; וכשהוא חונה אומר, איני חונה עד שיבוא אוהבי.",
+            "en": "One verse says, “Moses said, Arise, O Lord,” and another says, “by the word of the Lord they journeyed.” How can both stand? A parable: a king traveling the road with his friend beside him. When he sets out he says, I will not set out until my friend says so; and when he camps he says, I will not camp until my friend arrives."
+          },
+          "highlight": [
+            "kuma",
+            "binsoa"
+          ],
+          "annotation": {
+            "en": "The Sifrei holds both at once. God moves the camp — and waits for Moses' word to do it. Sovereignty and love, leaning on each other; the king will not travel without his friend."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "ar56-3",
+          "type": "question",
+          "text": {
+            "en": "If Israel moves only at God's command, why does it wait for Moses to say “Arise”? What does the parable of the king and his friend resolve — and refuse to resolve?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "kuma"
+          ]
+        },
+        {
+          "id": "ar56-4",
+          "type": "narration",
+          "text": {
+            "en": "Then she turns to the enemies again, and sets the Sifrei beside a midrash on a later war."
+          },
+          "highlight": [
+            "oyveicha",
+            "mesaneicha"
+          ]
+        },
+        {
+          "id": "ar56-5",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Bamidbar Rabbah 22:2",
+          "sourceLabel": {
+            "he": "במדבר רבה",
+            "en": "Bamidbar Rabbah"
+          },
+          "text": {
+            "he": "הקדוש ברוך הוא אמר \"נְקֹם נִקְמַת בְּנֵי יִשְׂרָאֵל\", ומשה אמר \"לָתֵת נִקְמַת ה'\"?! אמר לו משה: ריבונו של עולם, אילו היינו ערלים או עובדי עבודה זרה לא היו שונאים אותנו; אין רודפים אותנו אלא בשביל תורה ומצוות שנתת לנו. הוי — הנקמה שלך.",
+            "en": "The Holy One said, “Avenge the Israelites,” yet Moses said, “to render the Lord's vengeance”? Moses said: Master of the world, were we uncircumcised or idolaters they would not hate us; they pursue us only for the Torah and the commandments You gave us. Therefore — the vengeance is Yours."
+          },
+          "highlight": [
+            "oyveicha",
+            "mesaneicha"
+          ],
+          "annotation": {
+            "en": "God calls it Israel's vengeance; Moses insists it is God's. The midrash and the Sifrei meet: Israel is hated for what it carries. To strike at the people is to strike at the One whose Torah they bear."
+          }
+        },
+        {
+          "id": "ar56-6",
+          "type": "question",
+          "text": {
+            "en": "God names the war “Israel's vengeance”; Moses names it “the Lord's.” Who is right — and how does the answer turn on why Israel is hated at all?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "oyveicha",
+            "mesaneicha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ark-1971",
+      "title": {
+        "en": "1971 · A Book unto Itself"
+      },
+      "primaryText": {
+        "ref": "Numbers 10:35–36",
+        "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן וַיֹּאמֶר מֹשֶׁה קוּמָה יְהֹוָה וְיָפֻצוּ אֹיְבֶיךָ וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶיךָ וּבְנֻחֹה יֹאמַר שׁוּבָה יְהֹוָה רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+        "en": "When the Ark set out, Moses would say: Arise, O Lord! May Your enemies be scattered, and may Your foes flee before You! And when it came to rest, he would say: Return, O Lord, to the myriads and thousands of Israel!",
+        "words": {
+          "binsoa": {
+            "he": "וַיְהִי בִּנְסֹעַ הָאָרֹן",
+            "en": "When the Ark set out"
+          },
+          "kuma": {
+            "he": "קוּמָה יְהֹוָה",
+            "en": "Arise, O Lord"
+          },
+          "oyveicha": {
+            "he": "וְיָפֻצוּ אֹיְבֶיךָ",
+            "en": "May Your enemies be scattered"
+          },
+          "mesaneicha": {
+            "he": "וְיָנֻסוּ מְשַׂנְאֶיךָ",
+            "en": "may Your foes flee"
+          },
+          "shuva": {
+            "he": "שׁוּבָה יְהֹוָה",
+            "en": "Return, O Lord"
+          },
+          "rivevot": {
+            "he": "רִבְבוֹת אַלְפֵי יִשְׂרָאֵל",
+            "en": "the myriads and thousands of Israel"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "ar71-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשל״א / 1971. Her last sheet on these verses. She lingers, this final time, on the resting-cry — and on what “the myriads and thousands of Israel” might mean."
+          },
+          "highlight": [
+            "shuva",
+            "rivevot"
+          ]
+        },
+        {
+          "id": "ar71-2",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "R. S. R. Hirsch on Numbers 10:36",
+          "sourceLabel": {
+            "he": "רש״ר הירש",
+            "en": "R. Hirsch"
+          },
+          "text": {
+            "he": "אין \"רבבות אלפי ישראל\" רבבה כפול אלף, אלא הרבבות אשר יקומו ויצמחו מתוך אלפי ישראל או יסתפחו אליהם. שני פסוקים אלה כוללים בקשה לא לשעתה אלא לדורות, ויש בהם רמז לאחרית הימים.",
+            "en": "“The myriads and thousands of Israel” is not a myriad times a thousand. It is the myriads that will arise and grow out of the thousands of Israel, or be joined to them. These two verses hold a request not for the moment but for the generations — a hint of the end of days."
+          },
+          "highlight": [
+            "rivevot"
+          ],
+          "annotation": {
+            "en": "Hirsch (19th-c. Germany) reads the number as a promise. Not a head-count of the camp, but the multitudes yet to come — those born of Israel and those who will attach themselves to it."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "ar71-3",
+          "type": "narration",
+          "text": {
+            "en": "Read this way, the little book of two verses is not about one journey through the wilderness."
+          },
+          "highlight": [
+            "shuva"
+          ]
+        },
+        {
+          "id": "ar71-4",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Zechariah 2:15 (cited by Hirsch)",
+          "sourceLabel": {
+            "he": "זכריה ב׳",
+            "en": "Zechariah 2:15"
+          },
+          "text": {
+            "he": "וְנִלְווּ גוֹיִם רַבִּים אֶל ה' בַּיּוֹם הַהוּא וְהָיוּ לִי לְעָם, וְשָׁכַנְתִּי בְתוֹכֵךְ.",
+            "en": "And many nations shall join themselves to the Lord on that day and become My people; and I will dwell in your midst."
+          },
+          "highlight": [
+            "rivevot"
+          ],
+          "annotation": {
+            "en": "Hirsch hears Moses' resting-cry answered by a prophet — one of Moses' last students, Zechariah. “Return to the myriads of Israel” becomes a prayer for the day the nations stream in and God dwells among them."
+          }
+        },
+        {
+          "id": "ar71-5",
+          "type": "question",
+          "text": {
+            "en": "If the inverted nuns mark “a book unto itself,” what is this small book about — one moment in the desert, or the whole arc to the end of days?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "shuva",
+            "rivevot"
+          ]
+        },
+        {
+          "id": "ar71-6",
+          "type": "narration",
+          "text": {
+            "en": "Twenty-six years; three gilyonot; six words. Walk back up, and choose again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "section-elders",
+      "title": {
+        "en": "The Elders & Eldad and Medad"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:16–17, 26, 29",
+        "he": "וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה אֶסְפָה לִּי שִׁבְעִים אִישׁ מִזִּקְנֵי יִשְׂרָאֵל אֲשֶׁר יָדַעְתָּ כִּי הֵם זִקְנֵי הָעָם וְשֹׁטְרָיו וְלָקַחְתָּ אֹתָם אֶל אֹהֶל מוֹעֵד וְהִתְיַצְּבוּ שָׁם עִמָּךְ וְיָרַדְתִּי וְדִבַּרְתִּי עִמְּךָ שָׁם וְאָצַלְתִּי מִן הָרוּחַ אֲשֶׁר עָלֶיךָ וְשַׂמְתִּי עֲלֵיהֶם וְנָשְׂאוּ אִתְּךָ בְּמַשָּׂא הָעָם וְלֹא תִשָּׂא אַתָּה לְבַדֶּךָ … וַיִּשָּׁאֲרוּ שְׁנֵי אֲנָשִׁים בַּמַּחֲנֶה שֵׁם הָאֶחָד אֶלְדָּד וְשֵׁם הַשֵּׁנִי מֵידָד וַתָּנַח עֲלֵהֶם הָרוּחַ וְהֵמָּה בַּכְּתֻבִים וְלֹא יָצְאוּ הָאֹהֱלָה וַיִּתְנַבְּאוּ בַּמַּחֲנֶה … וַיֹּאמֶר לוֹ מֹשֶׁה הַמְקַנֵּא אַתָּה לִי וּמִי יִתֵּן כׇּל עַם יְהֹוָה נְבִיאִים כִּי יִתֵּן יְהֹוָה אֶת רוּחוֹ עֲלֵיהֶם",
+        "en": "Then the Lord said to Moses, “Gather for Me seventy of Israel’s elders of whom you have experience as elders and officers of the people, and bring them to the Tent of Meeting and let them take their place there with you. I will come down and speak with you there, and I will draw upon the spirit that is on you and put it upon them; they shall share the burden of the people with you, and you shall not bear it alone. … Two of the men, one named Eldad and the other Medad, had remained in camp; yet the spirit rested upon them—they were among those recorded, but they had not gone out to the Tent—and they spoke in ecstasy in the camp. … But Moses said to him, “Are you wrought up on my account? Would that all the Lord’s people were prophets, that the Lord inspired them!”",
+        "words": {
+          "asfa": {
+            "he": "אֶסְפָה לִּי שִׁבְעִים אִישׁ",
+            "en": "Gather for Me seventy"
+          },
+          "veatzalti": {
+            "he": "וְאָצַלְתִּי מִן הָרוּחַ",
+            "en": "I will draw upon the spirit"
+          },
+          "eldad": {
+            "he": "שֵׁם הָאֶחָד אֶלְדָּד",
+            "en": "one named Eldad"
+          },
+          "vayitnabu": {
+            "he": "וַיִּתְנַבְּאוּ בַּמַּחֲנֶה",
+            "en": "they spoke in ecstasy in the camp"
+          },
+          "miyiten": {
+            "he": "וּמִי יִתֵּן כׇּל עַם יְהֹוָה נְבִיאִים",
+            "en": "Would that all the Lord’s people were prophets"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "el-1",
+          "type": "narration",
+          "text": {
+            "en": "God answers Moses' exhaustion: gather seventy elders, and I will draw upon the spirit that is on you and place it on them."
+          },
+          "highlight": [
+            "asfa",
+            "veatzalti"
+          ]
+        },
+        {
+          "id": "el-2",
+          "type": "narration",
+          "text": {
+            "en": "The spirit rests on the seventy. But two men, Eldad and Medad, had stayed in the camp — and it rested on them too."
+          },
+          "highlight": [
+            "eldad",
+            "vayitnabu"
+          ]
+        },
+        {
+          "id": "el-3",
+          "type": "narration",
+          "text": {
+            "en": "Joshua wants them silenced. Moses answers: would that all the Lord's people were prophets."
+          },
+          "highlight": [
+            "miyiten"
+          ],
+          "effect": "glow"
+        },
+        {
+          "id": "el-4",
+          "type": "narration",
+          "text": {
+            "en": "Two of Nechama's gilyonot follow this spreading of the spirit — one on the seventy, one on the two who held back."
+          }
+        }
+      ]
+    },
+    {
+      "id": "elders-fork",
+      "type": "decision",
+      "level": 1,
+      "prompt": {
+        "en": "Which of Nechama's angles on the elders?"
+      },
+      "branches": [
+        {
+          "id": "el-1946",
+          "label": {
+            "en": "1946 — The Seventy"
+          },
+          "blurb": {
+            "en": "How do you choose seventy from a number that won't divide by twelve? The lottery of the slips, the two who drew back — and the candle that lights a hundred and loses nothing."
+          },
+          "target": "elders-1946"
+        },
+        {
+          "id": "el-1957",
+          "label": {
+            "en": "1957 — Eldad and Medad"
+          },
+          "blurb": {
+            "en": "A candle, or a vessel poured out? What did the two prophesy — and why is the humblest man on earth the one who will not be jealous for his own honor?"
+          },
+          "target": "elders-1957"
+        }
+      ]
+    },
+    {
+      "id": "elders-1946",
+      "title": {
+        "en": "1946 · The Seventy"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:16–17, 26, 29",
+        "he": "וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה אֶסְפָה לִּי שִׁבְעִים אִישׁ מִזִּקְנֵי יִשְׂרָאֵל אֲשֶׁר יָדַעְתָּ כִּי הֵם זִקְנֵי הָעָם וְשֹׁטְרָיו וְלָקַחְתָּ אֹתָם אֶל אֹהֶל מוֹעֵד וְהִתְיַצְּבוּ שָׁם עִמָּךְ וְיָרַדְתִּי וְדִבַּרְתִּי עִמְּךָ שָׁם וְאָצַלְתִּי מִן הָרוּחַ אֲשֶׁר עָלֶיךָ וְשַׂמְתִּי עֲלֵיהֶם וְנָשְׂאוּ אִתְּךָ בְּמַשָּׂא הָעָם וְלֹא תִשָּׂא אַתָּה לְבַדֶּךָ … וַיִּשָּׁאֲרוּ שְׁנֵי אֲנָשִׁים בַּמַּחֲנֶה שֵׁם הָאֶחָד אֶלְדָּד וְשֵׁם הַשֵּׁנִי מֵידָד וַתָּנַח עֲלֵהֶם הָרוּחַ וְהֵמָּה בַּכְּתֻבִים וְלֹא יָצְאוּ הָאֹהֱלָה וַיִּתְנַבְּאוּ בַּמַּחֲנֶה … וַיֹּאמֶר לוֹ מֹשֶׁה הַמְקַנֵּא אַתָּה לִי וּמִי יִתֵּן כׇּל עַם יְהֹוָה נְבִיאִים כִּי יִתֵּן יְהֹוָה אֶת רוּחוֹ עֲלֵיהֶם",
+        "en": "Then the Lord said to Moses, “Gather for Me seventy of Israel’s elders of whom you have experience as elders and officers of the people, and bring them to the Tent of Meeting and let them take their place there with you. I will come down and speak with you there, and I will draw upon the spirit that is on you and put it upon them; they shall share the burden of the people with you, and you shall not bear it alone. … Two of the men, one named Eldad and the other Medad, had remained in camp; yet the spirit rested upon them—they were among those recorded, but they had not gone out to the Tent—and they spoke in ecstasy in the camp. … But Moses said to him, “Are you wrought up on my account? Would that all the Lord’s people were prophets, that the Lord inspired them!”",
+        "words": {
+          "asfa": {
+            "he": "אֶסְפָה לִּי שִׁבְעִים אִישׁ",
+            "en": "Gather for Me seventy"
+          },
+          "veatzalti": {
+            "he": "וְאָצַלְתִּי מִן הָרוּחַ",
+            "en": "I will draw upon the spirit"
+          },
+          "eldad": {
+            "he": "שֵׁם הָאֶחָד אֶלְדָּד",
+            "en": "one named Eldad"
+          },
+          "vayitnabu": {
+            "he": "וַיִּתְנַבְּאוּ בַּמַּחֲנֶה",
+            "en": "they spoke in ecstasy in the camp"
+          },
+          "miyiten": {
+            "he": "וּמִי יִתֵּן כׇּל עַם יְהֹוָה נְבִיאִים",
+            "en": "Would that all the Lord’s people were prophets"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "el46-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תש״ו / 1946. She opens on a problem of arithmetic that became a problem of fairness: seventy elders, twelve tribes."
+          },
+          "highlight": [
+            "asfa"
+          ]
+        },
+        {
+          "id": "el46-2",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Sanhedrin 17a",
+          "sourceLabel": {
+            "he": "סנהדרין י״ז.",
+            "en": "Sanhedrin 17a"
+          },
+          "text": {
+            "he": "אמר משה: אברור שישה מכל שבט — נמצאו שניים יתרים; חמישה חמישה — נמצאו עשרה חסרים. הריני מטיל קנאה בין השבטים! מה עשה? נטל שבעים ושניים פתקין, על שבעים כתב \"זקן\" ושניים הניח חלק. מי שעלה בידו \"זקן\" — כבר קידשך שמים; מי שעלה בידו חלק — המקום לא חפץ בך.",
+            "en": "Moses said: if I pick six from each tribe, there are two too many; five from each, ten too few; six from some and five from others — I sow envy between the tribes! What did he do? He took seventy-two slips, wrote “elder” on seventy and left two blank. Whoever drew “elder” — Heaven has sanctified you; whoever drew a blank — the Omnipresent did not desire you."
+          },
+          "highlight": [
+            "asfa"
+          ],
+          "annotation": {
+            "en": "The lottery is not about chance but about fairness: six from every tribe, and the surplus two resolved by Heaven rather than by Moses, so no tribe could resent another."
+          }
+        },
+        {
+          "id": "el46-3",
+          "type": "narration",
+          "text": {
+            "en": "And the two who drew blanks — or who never came. The Tannaim split over Eldad and Medad."
+          },
+          "highlight": [
+            "eldad"
+          ]
+        },
+        {
+          "id": "el46-4",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Sanhedrin 17a",
+          "sourceLabel": {
+            "he": "ר׳ שמעון",
+            "en": "Rabbi Shimon"
+          },
+          "text": {
+            "he": "אמרו אלדד ומידד: אין אנו ראויים לאותה גדולה. אמר הקדוש ברוך הוא: הואיל ומיעטתם עצמכם, הריני מוסיף גדולה על גדולתכם! ומה גדולה הוסיף? שהנביאים כולם נתנבאו ופסקו — והם נתנבאו ולא פסקו.",
+            "en": "Eldad and Medad said: we are not worthy of that greatness. The Holy One said: since you made yourselves small, I will add greatness to your greatness! And what did He add? That all the other prophets prophesied and stopped — but these prophesied and did not stop."
+          },
+          "highlight": [
+            "eldad"
+          ],
+          "annotation": {
+            "en": "Rabbi Shimon's reading: the two stayed back out of humility, and were rewarded with the one thing the seventy lacked — prophecy that never ceased. The ones who shrank from honor outlasted it."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "el46-5",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: Moses gives of his spirit to seventy others. Does he have less for it?"
+          },
+          "highlight": [
+            "veatzalti"
+          ]
+        },
+        {
+          "id": "el46-6",
+          "type": "commentary",
+          "source": "Rashi",
+          "ref": "Rashi on Numbers 11:17",
+          "sourceLabel": {
+            "he": "רש״י",
+            "en": "Rashi"
+          },
+          "text": {
+            "he": "למה משה דומה באותה שעה? לנר שמונח על גבי מנורה, והכל מדליקין הימנו, ואין אורו חסר כלום.",
+            "en": "What was Moses like at that moment? Like a lamp set upon the lampstand, from which all light their lamps — and its own light is in no way diminished."
+          },
+          "highlight": [
+            "veatzalti"
+          ],
+          "annotation": {
+            "en": "The image answers the anxiety of shared authority. To kindle seventy other flames from your own costs the first flame nothing. Leadership given away is not leadership lost."
+          }
+        },
+        {
+          "id": "el46-7",
+          "type": "question",
+          "text": {
+            "en": "Eldad and Medad made themselves small and were raised; the seventy were chosen by lot to avoid envy. What does this whole episode teach about how the spirit is shared — and who is fit to carry it?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "eldad",
+            "veatzalti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elders-1957",
+      "title": {
+        "en": "1957 · Eldad and Medad"
+      },
+      "primaryText": {
+        "ref": "Numbers 11:16–17, 26, 29",
+        "he": "וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה אֶסְפָה לִּי שִׁבְעִים אִישׁ מִזִּקְנֵי יִשְׂרָאֵל אֲשֶׁר יָדַעְתָּ כִּי הֵם זִקְנֵי הָעָם וְשֹׁטְרָיו וְלָקַחְתָּ אֹתָם אֶל אֹהֶל מוֹעֵד וְהִתְיַצְּבוּ שָׁם עִמָּךְ וְיָרַדְתִּי וְדִבַּרְתִּי עִמְּךָ שָׁם וְאָצַלְתִּי מִן הָרוּחַ אֲשֶׁר עָלֶיךָ וְשַׂמְתִּי עֲלֵיהֶם וְנָשְׂאוּ אִתְּךָ בְּמַשָּׂא הָעָם וְלֹא תִשָּׂא אַתָּה לְבַדֶּךָ … וַיִּשָּׁאֲרוּ שְׁנֵי אֲנָשִׁים בַּמַּחֲנֶה שֵׁם הָאֶחָד אֶלְדָּד וְשֵׁם הַשֵּׁנִי מֵידָד וַתָּנַח עֲלֵהֶם הָרוּחַ וְהֵמָּה בַּכְּתֻבִים וְלֹא יָצְאוּ הָאֹהֱלָה וַיִּתְנַבְּאוּ בַּמַּחֲנֶה … וַיֹּאמֶר לוֹ מֹשֶׁה הַמְקַנֵּא אַתָּה לִי וּמִי יִתֵּן כׇּל עַם יְהֹוָה נְבִיאִים כִּי יִתֵּן יְהֹוָה אֶת רוּחוֹ עֲלֵיהֶם",
+        "en": "Then the Lord said to Moses, “Gather for Me seventy of Israel’s elders of whom you have experience as elders and officers of the people, and bring them to the Tent of Meeting and let them take their place there with you. I will come down and speak with you there, and I will draw upon the spirit that is on you and put it upon them; they shall share the burden of the people with you, and you shall not bear it alone. … Two of the men, one named Eldad and the other Medad, had remained in camp; yet the spirit rested upon them—they were among those recorded, but they had not gone out to the Tent—and they spoke in ecstasy in the camp. … But Moses said to him, “Are you wrought up on my account? Would that all the Lord’s people were prophets, that the Lord inspired them!”",
+        "words": {
+          "asfa": {
+            "he": "אֶסְפָה לִּי שִׁבְעִים אִישׁ",
+            "en": "Gather for Me seventy"
+          },
+          "veatzalti": {
+            "he": "וְאָצַלְתִּי מִן הָרוּחַ",
+            "en": "I will draw upon the spirit"
+          },
+          "eldad": {
+            "he": "שֵׁם הָאֶחָד אֶלְדָּד",
+            "en": "one named Eldad"
+          },
+          "vayitnabu": {
+            "he": "וַיִּתְנַבְּאוּ בַּמַּחֲנֶה",
+            "en": "they spoke in ecstasy in the camp"
+          },
+          "miyiten": {
+            "he": "וּמִי יִתֵּן כׇּל עַם יְהֹוָה נְבִיאִים",
+            "en": "Would that all the Lord’s people were prophets"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "el57-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשי״ז / 1957. She returns to the spreading spirit, and notices the Sages used two different images for it."
+          },
+          "highlight": [
+            "veatzalti"
+          ]
+        },
+        {
+          "id": "el57-2",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Bamidbar Rabbah 15:19",
+          "sourceLabel": {
+            "he": "במדבר רבה",
+            "en": "Bamidbar Rabbah"
+          },
+          "text": {
+            "he": "שמא חסר משה מנבואתו כלום? לאו! למה הדבר דומה? לנר שהיה דולק, והדליקו ממנו כמה נרות, ואור דליקתו לא חסר. אבל \"וְנָתַתָּה מֵהוֹדְךָ עָלָיו\" (ליהושע) — כמערֶה מכלי אל כלי.",
+            "en": "Did Moses lose anything of his prophecy? No! To what is it like? To a lamp from which many lamps are lit, and its own light is undiminished. But of Joshua — “you shall put of your splendor upon him” — it is like pouring from one vessel into another."
+          },
+          "highlight": [
+            "veatzalti"
+          ],
+          "annotation": {
+            "en": "Two metaphors, two transmissions. To the seventy, Moses is a candle — he gives and keeps. To Joshua, his successor, he is a vessel poured out — what passes to the heir, the master himself relinquishes."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "el57-3",
+          "type": "narration",
+          "text": {
+            "en": "Second crux: what did the two actually prophesy? The Gemara offers three answers."
+          },
+          "highlight": [
+            "vayitnabu"
+          ]
+        },
+        {
+          "id": "el57-4",
+          "type": "commentary",
+          "source": "Talmud",
+          "ref": "Sanhedrin 17a",
+          "sourceLabel": {
+            "he": "סנהדרין י״ז.",
+            "en": "Sanhedrin 17a"
+          },
+          "text": {
+            "he": "ומה נבואה נתנבאו? אמרו: משה מת, יהושע מכניס את ישראל לארץ. אבא חנין אומר: על עסקי שׂלָו. רב נחמן אמר: על עסקי גוג ומגוג היו מתנבאים.",
+            "en": "And what did they prophesy? They said: Moses will die, and Joshua will bring Israel into the land. Abba Ḥanin says: about the quail. Rav Naḥman says: they were prophesying about Gog and Magog."
+          },
+          "highlight": [
+            "vayitnabu"
+          ],
+          "annotation": {
+            "en": "Three readings of two prophets: the succession of Joshua, the coming of the quail, or the war at the end of days. Rashi chose the first — the very prophecy that would explain Joshua's alarm."
+          }
+        },
+        {
+          "id": "el57-5",
+          "type": "narration",
+          "text": {
+            "en": "Third crux: Joshua, alarmed, says “restrain them.” Moses answers with a wish."
+          },
+          "highlight": [
+            "miyiten"
+          ]
+        },
+        {
+          "id": "el57-6",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Akedat Yitzhak (R. Yitzhak Arama)",
+          "sourceLabel": {
+            "he": "עקדת יצחק",
+            "en": "Akeidat Yitzhak"
+          },
+          "text": {
+            "he": "דבר גדול וענוה עצומה דיבר הנביא: אין צריך לומר שלא היה מקנא באלה שהם תלמידיו, אלא שהוא משתוקק שיהיו כל עם ה' נביאים. ואם הוא שהכל מתקנאים בו — הנה הוא לא יקנא בזה.",
+            "en": "A great thing, and a profound humility, the prophet spoke: not only was he not jealous of these, his own disciples — he yearned that all the Lord's people should be prophets. And though everyone is jealous of him, he is jealous of no one."
+          },
+          "highlight": [
+            "miyiten"
+          ],
+          "annotation": {
+            "en": "Arama (15th-c. Spain) ties it back to the chapter's earlier note: the humblest man on earth. Only one with no stake in his own honor could wish his gift spread to everyone."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "el57-7",
+          "type": "question",
+          "text": {
+            "en": "Joshua is “jealous for Moses' sake”; Moses wishes the spirit on all. Why is the man the Torah calls humblest the one who least guards his own prophecy?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "miyiten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-cloud",
+      "title": {
+        "en": "The Cloud & the Trumpets"
+      },
+      "primaryText": {
+        "ref": "Numbers 9:15, 18, 23; 10:9",
+        "he": "וּבְיוֹם הָקִים אֶת הַמִּשְׁכָּן כִּסָּה הֶעָנָן אֶת הַמִּשְׁכָּן לְאֹהֶל הָעֵדֻת וּבָעֶרֶב יִהְיֶה עַל הַמִּשְׁכָּן כְּמַרְאֵה אֵשׁ עַד בֹּקֶר … עַל פִּי יְהֹוָה יִסְעוּ בְּנֵי יִשְׂרָאֵל וְעַל פִּי יְהֹוָה יַחֲנוּ כׇּל יְמֵי אֲשֶׁר יִשְׁכֹּן הֶעָנָן עַל הַמִּשְׁכָּן יַחֲנוּ … עַל פִּי יְהֹוָה יַחֲנוּ וְעַל פִּי יְהֹוָה יִסָּעוּ אֶת מִשְׁמֶרֶת יְהֹוָה שָׁמָרוּ עַל פִּי יְהֹוָה בְּיַד מֹשֶׁה … וְכִי תָבֹאוּ מִלְחָמָה בְּאַרְצְכֶם עַל הַצַּר הַצֹּרֵר אֶתְכֶם וַהֲרֵעֹתֶם בַּחֲצֹצְרֹת וְנִזְכַּרְתֶּם לִפְנֵי יְהֹוָה אֱלֹהֵיכֶם וְנוֹשַׁעְתֶּם מֵאֹיְבֵיכֶם",
+        "en": "On the day that the Tabernacle was set up, the cloud covered the Tabernacle, the Tent of the Pact; and in the evening it rested over the Tabernacle in the likeness of fire until morning. … At the Lord’s command the Israelites broke camp, and at the Lord’s command they made camp: they remained encamped as long as the cloud stayed over the Tabernacle. … On a sign from the Lord they made camp and on a sign from the Lord they broke camp; they observed the Lord’s mandate—at the Lord’s bidding through Moses. … When you are at war in your land against an aggressor who attacks you, you shall sound short blasts on the trumpets, that you may be remembered before the Lord your God and be delivered from your enemies.",
+        "words": {
+          "kisaanan": {
+            "he": "כִּסָּה הֶעָנָן אֶת הַמִּשְׁכָּן",
+            "en": "the cloud covered the Tabernacle"
+          },
+          "alpibroke": {
+            "he": "עַל פִּי יְהֹוָה יִסְעוּ",
+            "en": "At the Lord’s command the Israelites broke camp"
+          },
+          "beyadmoshe": {
+            "he": "עַל פִּי יְהֹוָה בְּיַד מֹשֶׁה",
+            "en": "at the Lord’s bidding through Moses"
+          },
+          "harueotem": {
+            "he": "וַהֲרֵעֹתֶם בַּחֲצֹצְרֹת",
+            "en": "you shall sound short blasts on the trumpets"
+          },
+          "nizkartem": {
+            "he": "וְנִזְכַּרְתֶּם לִפְנֵי יְהֹוָה",
+            "en": "remembered before the Lord"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "cl-1",
+          "type": "narration",
+          "text": {
+            "en": "The cloud covers the Tabernacle. When it lifts, Israel moves; where it settles, they camp."
+          },
+          "highlight": [
+            "kisaanan",
+            "alpibroke"
+          ]
+        },
+        {
+          "id": "cl-2",
+          "type": "narration",
+          "text": {
+            "en": "By the cloud, and by the silver trumpets, the whole nation learns when to march and when to halt — all of it at the Lord's bidding through Moses."
+          },
+          "highlight": [
+            "beyadmoshe"
+          ]
+        },
+        {
+          "id": "cl-3",
+          "type": "narration",
+          "text": {
+            "en": "And the trumpets do more than signal: sounded in war, they make Israel remembered before God."
+          },
+          "highlight": [
+            "harueotem",
+            "nizkartem"
+          ],
+          "effect": "glow"
+        },
+        {
+          "id": "cl-4",
+          "type": "narration",
+          "text": {
+            "en": "Two late gilyonot follow the cloud and the trumpets — how Israel moved, and what the blast was for."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloud-fork",
+      "type": "decision",
+      "level": 1,
+      "prompt": {
+        "en": "Which of Nechama's angles on the cloud and the trumpets?"
+      },
+      "branches": [
+        {
+          "id": "cl-1967",
+          "label": {
+            "en": "1967 — The Trumpets"
+          },
+          "blurb": {
+            "en": "A long blast to gather, a broken blast to march. Why? And what does sounding the trumpet in war actually do — move God, or move the heart?"
+          },
+          "target": "cloud-1967"
+        },
+        {
+          "id": "cl-1969",
+          "label": {
+            "en": "1969 — Motion by the Cloud"
+          },
+          "blurb": {
+            "en": "Why does the Torah dwell so long on the cloud's comings and goings? A philosopher's answer — and the quarrel over whether the march ever burdened them."
+          },
+          "target": "cloud-1969"
+        }
+      ]
+    },
+    {
+      "id": "cloud-1967",
+      "title": {
+        "en": "1967 · The Trumpets"
+      },
+      "primaryText": {
+        "ref": "Numbers 10:2, 7, 9–10",
+        "he": "עֲשֵׂה לְךָ שְׁתֵּי חֲצוֹצְרֹת כֶּסֶף מִקְשָׁה תַּעֲשֶׂה אֹתָם וְהָיוּ לְךָ לְמִקְרָא הָעֵדָה וּלְמַסַּע אֶת הַמַּחֲנוֹת … וּבְהַקְהִיל אֶת הַקָּהָל תִּתְקְעוּ וְלֹא תָרִיעוּ … וְכִי תָבֹאוּ מִלְחָמָה בְּאַרְצְכֶם עַל הַצַּר הַצֹּרֵר אֶתְכֶם וַהֲרֵעֹתֶם בַּחֲצֹצְרֹת וְנִזְכַּרְתֶּם לִפְנֵי יְהֹוָה אֱלֹהֵיכֶם וְנוֹשַׁעְתֶּם מֵאֹיְבֵיכֶם וּבְיוֹם שִׂמְחַתְכֶם וּבְמוֹעֲדֵיכֶם וּבְרָאשֵׁי חׇדְשֵׁיכֶם וּתְקַעְתֶּם בַּחֲצֹצְרֹת עַל עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם וְהָיוּ לָכֶם לְזִכָּרוֹן לִפְנֵי אֱלֹהֵיכֶם אֲנִי יְהֹוָה אֱלֹהֵיכֶם",
+        "en": "Have two silver trumpets made; make them of hammered work. They shall serve you to summon the community and to set the divisions in motion. … While to convoke the congregation you shall blow long blasts, not short ones. … When you are at war in your land against an aggressor who attacks you, you shall sound short blasts on the trumpets, that you may be remembered before the Lord your God and be delivered from your enemies. And on your joyous occasions—your fixed festivals and new moon days—you shall sound the trumpets over your burnt offerings and your sacrifices of well-being. They shall be a reminder of you before your God: I, the Lord, am your God.",
+        "words": {
+          "lemikra": {
+            "he": "לְמִקְרָא הָעֵדָה",
+            "en": "to summon the community"
+          },
+          "titkeu": {
+            "he": "תִּתְקְעוּ וְלֹא תָרִיעוּ",
+            "en": "you shall blow long blasts, not short ones"
+          },
+          "harueotem": {
+            "he": "וַהֲרֵעֹתֶם בַּחֲצֹצְרֹת",
+            "en": "you shall sound short blasts on the trumpets"
+          },
+          "nizkartem": {
+            "he": "וְנִזְכַּרְתֶּם לִפְנֵי יְהֹוָה",
+            "en": "remembered before the Lord"
+          },
+          "zikaron": {
+            "he": "וְהָיוּ לָכֶם לְזִכָּרוֹן",
+            "en": "a reminder of you"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "cl67-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשכ״ז / 1967. The sheet she titles הַחֲצוֹצְרוֹת — the trumpets. She begins with two kinds of blast."
+          },
+          "highlight": [
+            "titkeu"
+          ]
+        },
+        {
+          "id": "cl67-2",
+          "type": "narration",
+          "text": {
+            "en": "To gather, a long steady tekiah. To set the camps marching, a broken teruah. Rashi sorts the signals; another reads the sounds themselves."
+          },
+          "highlight": [
+            "lemikra",
+            "titkeu"
+          ]
+        },
+        {
+          "id": "cl67-3",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "HaKtav VeHaKabbalah on Numbers 10:7",
+          "sourceLabel": {
+            "he": "הכתב והקבלה",
+            "en": "HaKtav VeHaKabbalah"
+          },
+          "text": {
+            "he": "שורש \"תקע\" כולל נעיצת דבר בדבר והתדבקו בו, וקול התקיעה קול נמשך מתדבק יחד; לכן למקרא העדה ולהתאחד במקום אחד — קול התקיעה. ושם \"תרועה\" משורש \"רוע\", הנענוּת והטלטול; וקול התרועה קול שבור ומתנועע — לכן בא למסע המחנות.",
+            "en": "The root “taka” means fixing one thing into another, joining; and the tekiah is a sustained, unified sound — so for gathering the community and uniting in one place, the tekiah. But “teruah” is from the root for shaking and dislodging; its sound is broken and moving — so it comes for setting the camps in motion."
+          },
+          "highlight": [
+            "titkeu",
+            "harueotem"
+          ],
+          "annotation": {
+            "en": "Mecklenburg (19th-c. Germany) reads meaning out of acoustics. The unbroken blast binds the people together; the stammering blast unsettles them into motion. The sound is the message."
+          }
+        },
+        {
+          "id": "cl67-4",
+          "type": "narration",
+          "text": {
+            "en": "Then the trumpet of war: sound it, and you shall be remembered and saved. But what does the blast actually do?"
+          },
+          "highlight": [
+            "harueotem",
+            "nizkartem"
+          ]
+        },
+        {
+          "id": "cl67-5",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Abarbanel on Numbers 10:9",
+          "sourceLabel": {
+            "he": "אברבנאל",
+            "en": "Abarbanel"
+          },
+          "text": {
+            "he": "ציוה שיריעו בחצוצרות כדי שהשומעים יחרדו וישובו אל ה', כי בקול המרעיד יחריד לבב האנשים, ובזה יזכרו וישובו... \"ונזכרתם\" — רוצה לומר: עשו באופן שתִזָּכרו.",
+            "en": "He commanded the alarm-blast so that those who hear it would tremble and return to the Lord — for the quaking sound shakes the human heart, and through it they remember and repent. “You shall be remembered” means: act so that you become worthy of remembrance."
+          },
+          "highlight": [
+            "harueotem",
+            "nizkartem"
+          ],
+          "annotation": {
+            "en": "Abarbanel turns the trumpet inward. It is no magic summons to heaven; it shakes the hearer's own heart toward return. “You shall be remembered” is not a promise but an instruction: make yourselves worth remembering."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "cl67-6",
+          "type": "question",
+          "text": {
+            "en": "Does the war-trumpet reach up to God — or down into the heart of the one who blows it? What changes if “you shall be remembered” means “make yourselves worthy of being remembered”?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "harueotem",
+            "nizkartem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud-1969",
+      "title": {
+        "en": "1969 · Motion by the Cloud"
+      },
+      "primaryText": {
+        "ref": "Numbers 9:19, 21, 23; 10:10",
+        "he": "וּבְהַאֲרִיךְ הֶעָנָן עַל הַמִּשְׁכָּן יָמִים רַבִּים וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת מִשְׁמֶרֶת יְהֹוָה וְלֹא יִסָּעוּ … וְיֵשׁ אֲשֶׁר יִהְיֶה הֶעָנָן מֵעֶרֶב עַד בֹּקֶר וְנַעֲלָה הֶעָנָן בַּבֹּקֶר וְנָסָעוּ אוֹ יוֹמָם וָלַיְלָה וְנַעֲלָה הֶעָנָן וְנָסָעוּ … עַל פִּי יְהֹוָה יַחֲנוּ וְעַל פִּי יְהֹוָה יִסָּעוּ אֶת מִשְׁמֶרֶת יְהֹוָה שָׁמָרוּ עַל פִּי יְהֹוָה בְּיַד מֹשֶׁה … וּבְיוֹם שִׂמְחַתְכֶם וּבְמוֹעֲדֵיכֶם וּבְרָאשֵׁי חׇדְשֵׁיכֶם וּתְקַעְתֶּם בַּחֲצֹצְרֹת עַל עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם וְהָיוּ לָכֶם לְזִכָּרוֹן לִפְנֵי אֱלֹהֵיכֶם אֲנִי יְהֹוָה אֱלֹהֵיכֶם",
+        "en": "When the cloud lingered over the Tabernacle many days, the Israelites observed the Lord’s mandate and did not journey on. … And at such times as the cloud stayed from evening until morning, they broke camp as soon as the cloud lifted in the morning. Day or night, whenever the cloud lifted, they would break camp. … On a sign from the Lord they made camp and on a sign from the Lord they broke camp; they observed the Lord’s mandate—at the Lord’s bidding through Moses. … And on your joyous occasions—your fixed festivals and new moon days—you shall sound the trumpets over your burnt offerings and your sacrifices of well-being. They shall be a reminder of you before your God: I, the Lord, am your God.",
+        "words": {
+          "arichanan": {
+            "he": "וּבְהַאֲרִיךְ הֶעָנָן",
+            "en": "When the cloud lingered"
+          },
+          "loyisau": {
+            "he": "וְלֹא יִסָּעוּ",
+            "en": "did not journey on"
+          },
+          "naala": {
+            "he": "וְנַעֲלָה הֶעָנָן בַּבֹּקֶר",
+            "en": "the cloud lifted in the morning"
+          },
+          "beyadmoshe": {
+            "he": "עַל פִּי יְהֹוָה בְּיַד מֹשֶׁה",
+            "en": "at the Lord’s bidding through Moses"
+          },
+          "zikaron": {
+            "he": "וְהָיוּ לָכֶם לְזִכָּרוֹן",
+            "en": "a reminder of you"
+          }
+        }
+      },
+      "steps": [
+        {
+          "id": "cl69-1",
+          "type": "narration",
+          "text": {
+            "en": "Gilayon תשכ״ט / 1969. The Torah spends eight verses on the cloud's comings and goings — a day, a month, a year. Why such patient detail?"
+          },
+          "highlight": [
+            "arichanan",
+            "loyisau"
+          ]
+        },
+        {
+          "id": "cl69-2",
+          "type": "commentary",
+          "source": "Abarbanel",
+          "ref": "Akedat Yitzhak, Sha'ar 72",
+          "sourceLabel": {
+            "he": "עקדת יצחק",
+            "en": "Akeidat Yitzhak"
+          },
+          "text": {
+            "he": "העם היוצא ממצרים נשתקעו במנהגיהם ונמשכו אחר דעותיהם, אשר כולן מיוסדות על חכמת המזלות... שהעולם נוהג על פי ממשלתם. ולבטל הדעת הנפסד הזה, סידר האלוקים מסעות העם וחנייתם באופן שיתבטל מהם זה הדימוי — שעל פי ה' יחנו ועל פי ה' יסעו, לא על פי החישובים.",
+            "en": "The people who came out of Egypt were sunk in their customs and drawn after their opinions, all founded on the science of the constellations — that the world runs by their rule. To uproot this corrupt belief, God arranged the people's journeys and encampments so as to dissolve that illusion: by the word of the Lord they camped and by the word of the Lord they journeyed — not by the reckonings of the stars."
+          },
+          "highlight": [
+            "arichanan",
+            "loyisau"
+          ],
+          "annotation": {
+            "en": "Arama reads the cloud as a re-education. Egypt taught that the stars govern when to act; the unpredictable cloud teaches that only God's word does. The irregular schedule is the lesson."
+          },
+          "effect": "glow"
+        },
+        {
+          "id": "cl69-3",
+          "type": "narration",
+          "text": {
+            "en": "But did the cloud's unpredictable lifting burden the people, or spare them? Ramban and Bekhor Shor disagree."
+          },
+          "highlight": [
+            "naala"
+          ]
+        },
+        {
+          "id": "cl69-4",
+          "type": "commentary",
+          "source": "Ramban",
+          "ref": "Ramban on Numbers 9:19",
+          "sourceLabel": {
+            "he": "רמב״ן",
+            "en": "Ramban"
+          },
+          "text": {
+            "he": "אם יאריך הענן ימים רבים והמקום איננו טוב בעיניהם והיו מתאווים לנסוע — אף על פי כן לא יעברו על רצון ה'. ולפעמים יעמוד לילה אחד ויסעו בבוקר, אף על פי שהוא טורח גדול להם.",
+            "en": "If the cloud lingered many days and the place did not please them, and they longed to move on — even so they would not transgress the will of the Lord. And sometimes it stayed only a single night and they journeyed in the morning, though this was a great burden to them."
+          },
+          "highlight": [
+            "naala",
+            "loyisau"
+          ],
+          "annotation": {
+            "en": "For Ramban the schedule is a test of obedience. Whether the cloud overstayed or lifted at an exhausting hour, Israel bent its own will to God's — and the burden was the point."
+          }
+        },
+        {
+          "id": "cl69-5",
+          "type": "commentary",
+          "source": "Ibn Ezra",
+          "ref": "Bekhor Shor on Numbers 9:21",
+          "sourceLabel": {
+            "he": "בכור שור",
+            "en": "Bekhor Shor"
+          },
+          "text": {
+            "he": "ללמדך שלא היה נוסע כי אם בבוקר, ולא הטריחן מעולם בערב.",
+            "en": "To teach you that they journeyed only in the morning — and He never burdened them by night."
+          },
+          "highlight": [
+            "naala"
+          ],
+          "annotation": {
+            "en": "Bekhor Shor (12th-c. France) hears the opposite. The verse singles out the morning to say the march was always merciful: the cloud never lifted at an hour that would wear them out."
+          }
+        },
+        {
+          "id": "cl69-6",
+          "type": "question",
+          "text": {
+            "en": "Did the cloud's timing test Israel by burdening them (Ramban) or spare them by always lifting at dawn (Bekhor Shor)? Which reading better fits the plain sense of the verse?"
+          },
+          "effect": "pulse",
+          "highlight": [
+            "naala"
+          ]
+        }
+      ]
+    }
+  ]
+}

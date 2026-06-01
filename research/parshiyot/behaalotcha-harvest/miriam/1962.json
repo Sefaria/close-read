@@ -1,0 +1,165 @@
+{
+  "sheet_id": 161081,
+  "year_g": "1962",
+  "year_he": "תשכ\"ב",
+  "title": "פרשת בהעלותך תשכ\"ב - \"ומדוע לא יראתם לדבר בעבדי במשה\"",
+  "sefaria_url": "https://www.sefaria.org/sheets/161081",
+  "sections": [
+    {
+      "letter": "_intro",
+      "label": "(opening)",
+      "prose": [
+        "לחלקו הראשון של פרקנו עיין גיליון בהעלותך תשט\"ו."
+      ],
+      "sources": [],
+      "questions": []
+    },
+    {
+      "letter": "א",
+      "label": "א. שאלות ודיוקים ברש\"י",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Rashi on Numbers 12:5:3",
+          "he": "ד\"ה ויצאו שניהם: ומפני מה משכן והפרישן ממשה? לפי שאומרים מקצת שבחו של אדם בפניו וכולו שלא בפניו. וכן מצינו בנח, שלא בפניו נאמר \"איש צדיק תמים\" ובפניו נאמר \"כי אותך ראיתי צדיק לפני\". \nדבר אחר: שלא ישמע בנזיפתו של אהרן.",
+          "en": "ויצאו שניהם AND THEY BOTH WENT FORTH — And why did He bid them go further and so separate them from Moses? Because there is a rule that one should utter only a part of a man’s good qualities in his presence, but that the whole of them should be told only in his absence. Similarly we find in the case of Noah, that in his absence (i.e. when Scripture speaks about him) it says of him: “a righteous and whole-hearted man” (Genesis 6:9), whilst in his presence (i.e. where God is speaking to Noah) it states, (Genesis 7:1) “for thee I have seen righteous before me”, (and it does not add: whole-hearted) (Sifrei Bamidbar 102). — Another explanation is: God bid only Aaron and Miriam to draw near in order that he (Moses) should not hear the reprimand administered to Aaron."
+        }
+      ],
+      "questions": []
+    },
+    {
+      "letter": "א",
+      "label": "א.  מה קשה לו?",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Rashi on Numbers 12:1:1",
+          "he": "ד\"ה שמעו נא דברי: אין נא אלא לשון בקשה.",
+          "en": "ותדבר AND [MIRIAM AND AARON] SPAKE — The term דבר in every passage where it is used implies harsh language, for so it stales, (Genesis 42:30) “The man, the lord of the land spake (דבר) roughly to us”. The term אמר, however, is always an expression denoting supplication, for so it states, (Genesis 19:7) “And he said (ויאמר) ‘I beg of you (נא), my brethren, do not so wickedly” ; (verse 6 of this chapter) “And He said (ויאמר), Hear, I pray you (נא), My words’ — for the word נא always expresses supplication (Sifrei Bamidbar 99)."
+        },
+        {
+          "ref": "Genesis 19:18",
+          "he": "ד\"ה נא: לשון בקשה.",
+          "en": "And Lot said unto them: ‘Oh, not so, my lord;"
+        },
+        {
+          "ref": "Rashi on Numbers 12:6:1",
+          "he": "ד\"ה קח נא: אין נא אלא לשון בקשה...",
+          "en": "שמעו נא דברי HEAR, I PRAY YOU, MY WORDS — The word נא is always an expression of entreaty (Sifrei Bamidbar 103)."
+        },
+        {
+          "ref": "Rashi on Numbers 12:6:1",
+          "he": "ד\"ה הכר נא: אין נא אלא לשון בקשה. הכר נא בוראך ואל תאבד שלשה נפשות.",
+          "en": "שמעו נא דברי HEAR, I PRAY YOU, MY WORDS — The word נא is always an expression of entreaty (Sifrei Bamidbar 103)."
+        },
+        {
+          "ref": "Rashi on Numbers 12:6:1",
+          "he": "ד\"ה דבר נא: אין נא אלא לשון בקשה, בבקשה ממך הזהירם על כך שלא יאמר אותו צדיק...",
+          "en": "שמעו נא דברי HEAR, I PRAY YOU, MY WORDS — The word נא is always an expression of entreaty (Sifrei Bamidbar 103)."
+        },
+        {
+          "ref": "Numbers 12:6",
+          "he": "ד\"ה אם יהיה נביאכם: אם יהיו לכם נביאים.",
+          "en": "And He said: ‘Hear now My words: if there be a prophet among you, I the LORD do make Myself known unto him in a vision, I do speak with him in a dream."
+        },
+        {
+          "ref": "Rashi on Numbers 12:6:3",
+          "he": "ד\"ה ה' במראה אליו אתודע: שכינת שמי אינה נגלית עליו באספקלריא המאירה אלא בחלום וחזיון.",
+          "en": "ה׳ במראה אליו אתודע This means: the Shechinah (the Divine Glory) of my Name does not reveal Itself unto him in a “transparent glass” (i.e. a direct revelation), but in dreams and visions (cf. Sifrei Bamidbar 103)."
+        }
+      ],
+      "questions": [
+        "ב. השווה לדבריו את דבריו בפרשת נח (בראשית ז' א') \"מכאן שאומרים מקצת שבחו..\". הסבר, למה אמר רש\"י שם \"מכיון שאומרים\" ואילו אצלנו אמר \"לפי שאומרים\"?",
+        "ג.   מקובלנו מפי מפרשי רש\"י שאין רש\"י מביא שני פירושים ליישוב קושי אחד, אלא אם כן לא מצא יישוב מלא באחד מהם. הסבר לפי זה, למה לא הסתפק כאן באחד משני פירושיו?",
+        "הסבר מה בא להשמיענו? ואל תחשוב שהוא פירוש המילה, שכבר פירש מילה זו בכמה מקומות:"
+      ]
+    },
+    {
+      "letter": "א",
+      "label": "א.  מה ראה רש\"י להפוך את הדיבור בגוף ראשון \"אתודע\" לגוף שלישי \"שכינת שמי אינה נגלית אלא...\"?",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Rashi on Numbers 12:9:1",
+          "he": "ד\"ה ויחר אף ה' בם וילך: מאחר שהודיעם סרחונם גזר עליהם נידוי, קל וחומר לבשר ודם, שלא יכעוס על חברו עד שיודיענו סרחונו.",
+          "en": "ויחר אף ה’ בם וילך AND THE WRATH OF THE LORD GLOWED AGAINST THEM; AND HE WENT AWAY — Only after He had informed them of their offence did He decree “excommunication’ against them. All the more so should a human being not display anger against his fellow before he informs him of his offense (Sifrei Bamidbar 104)."
+        }
+      ],
+      "questions": [
+        "ב. מה ראה רש\"י לפרש את משפט ההווי החיובי \"במראה אליו אתודע\" למשפט שלילי והיפוכו \"אינה נגלית ב... אלא ב...\"?"
+      ]
+    },
+    {
+      "letter": "ב",
+      "label": "ב. פירושי \"במראה אליו\" וכו'",
+      "prose": [
+        "רש\"י:\n ראב\"ע:\n\n\nד\"ה אם יהיה נביאכם: אם יהיו לכם נביאים.\nד\"ה ה' במראה אליו אתודע: שכינת שמי אין נגלית עליו באספקלריא המאירה אלא בחלום וחזיון.\n\nד\"ה נביאכם: מי שיהיה מכם נביא ה'.\nד\"ה במראה: פירושו אם יהיה נביאכם שהוא נביא ה', כמו (דברי הימים ב' ט\"ז) \"והנבואה עודד הנביא\"; (בראשית כ\"ד) \"האהלה שרה אמו\"; (תהילים מ\"ה ז') \"כסאך אלוהים עולם\".\n\n\nד\"ה ומראה ולא בחידות: \"ומראה\" – זה מראה דיבור, שאני מפרש לו דיבורי במראית פנים שבו ואיני סותמו לו בחידות, מענין שנאמר ליחזקאל (י\"ז ב') \"חוד חידה\" וכו'.\nיכול מראה שכינה? תלמוד לומר (שמות ל\"ג כ') \"לא תוכל לראות פני\".\n\nד\"ה במראה: במראות הלילה.\nד\"ה בחלום אדבר בו: כפול כדרך הנבואות.\nד\"ה במראה ולא בחידות: הטעם שאראה לו הדיבור כאשר הוא כצורת המשכן.\n(עיין שמות כ\"ה מ': \"וראה ועשה בתבניתם\")\nד\"ה ולא בחידות: כמו (יחזקאל י\"ג ג') \"הנשר הגדול\".",
+        "רמבמ\"ן:\nEinen Propheten euresgleichen gebe ich, der ewige mich in einem Gesicht zu erkennen... nut volligen Deutlichkeit nicht in Rotseln",
+        "בובר-רוזנצוויג:\nin Gesicht geb ich ihm mich zu kennen... ausichtig nicht in Rotseln"
+      ],
+      "sources": [
+        {
+          "ref": "Numbers 12:6",
+          "he": "\"בַּמַּרְאָה אֵלָיו אֶתְוַדָּע       בַּחֲלוֹם אֲדַבֶּר בּוֹ\"",
+          "en": "And He said: ‘Hear now My words: if there be a prophet among you, I the LORD do make Myself known unto him in a vision, I do speak with him in a dream."
+        },
+        {
+          "ref": "Numbers 12:8",
+          "he": "\"פֶּה אֶל פֶּה אֲדַבֶּר בּוֹ        וּמַרְאֶה וְלֹא בְחִידֹת\"",
+          "en": "with him do I speak mouth to mouth, even manifestly, and not in dark speeches; and the similitude of the LORD doth he behold; wherefore then were ye not afraid to speak against My servant, against Moses?’"
+        }
+      ],
+      "questions": [
+        "1.  הסבר מה בין רש\"י לראב\"ע בפירוש המבנה התחבירי של פסוק ו'?",
+        "2. כיצד מפרש כל אחד משני הפרשנים הנ\"ל את העדר הבי\"ת במילת \"ומראה\" שבפסוק ה'?",
+        "3.  האם מילת \"מראֶה\" (בסגול) שבבראשית ח' מנוגת למילת \"מראָה\" (בקמץ) שבפסוק ו', או היא מנוגדת למילת \"חידות\" שבפסוק ח', או שהיא מנוגדת לשניהם? (לפי כל אחד מן הפרשנים הנ\"ל)",
+        "4. הסבר את המלים המסומנות בקו.",
+        "* השווה לשאלה זו את שני התרגומים לפסוקינו:",
+        "ההולכים התרגומים בדרך אחד הפרשנים דלעיל? במה עולה התרגום האחרון על קודמו?"
+      ]
+    },
+    {
+      "letter": "ג",
+      "label": "ג. משה זכה בשלושה דברים",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 12:8",
+          "he": "\"וּתְמֻנַת ה' יַבִּיט\"",
+          "en": "with him do I speak mouth to mouth, even manifestly, and not in dark speeches; and the similitude of the LORD doth he behold; wherefore then were ye not afraid to speak against My servant, against Moses?’"
+        },
+        {
+          "ref": "Berakhot 7a:31-32",
+          "he": "דאמר ר' שמואל בר נחמני אמר ר' יונתן: בשכר שלשה זכה לשלשה. בשכר (שמות ג') \"ויסתר משה פניו\" זכה לקלסתר פנים (רש\"י: כי קרן עור פניו);\nבשכר \"כי ירא\" זכה ל\"ויראו מגשת אליו\";\nבשכר \"מהביט\" זכה ל\"ותמונת ה' יביט\".",
+          "en": "This disagrees with that which Rabbi Shmuel bar Naḥmani said that Rabbi Yonatan said, as Rabbi Shmuel bar Naḥmani said that Rabbi Yonatan said: Specifically as a reward for three acts of humility in averting his glance at the burning bush, Moses was privileged to experience three great revelations: Because “Moses concealed his face, fearing to gaze upon God” (Exodus 3:6), he was privileged to have his countenance [kelaster] glow. \nBecause he “feared,” he was privileged that “they feared to approach him” (Exodus 34:30). \nBecause he did not “gaze,” he was privileged to “behold the likeness of the Lord” (Numbers 12:8)."
+        }
+      ],
+      "questions": [
+        "מהרש\"א:\nלפי שהרואה ומסתכל בדברים האלוקיים יש לו להרחיק עצמו מפני שלשה דברים: האחד היא יראה השכלית שירא לגשת אל דבר הגדול והנורא... השנית מונע עצמו מפני קוצר המשיג, שלא יבוא לטעות על פי עיונו בשכלו. והשלישי: מפני עומק המושג...",
+        "הסבר את הרעיון שבדברי הגמרא הנ\"ל."
+      ]
+    },
+    {
+      "letter": "ד",
+      "label": "ד. כבש חרונו - ואחר העניש",
+      "prose": [],
+      "sources": [
+        {
+          "ref": "Numbers 12:9",
+          "he": "\"וַיִּחַר אַף ה' בָּם וַיֵּלַךְ\"",
+          "en": "And the anger of the LORD was kindled against them; and He departed."
+        },
+        {
+          "ref": "Haamek Davar on Numbers 12:9:1",
+          "he": "ד\"ה וילך: חרון אף הלך כרגע, והיה העונש לאחר שהלך החרון, דאילו היה מעניש בחרון אף, לא היה משתייר חס ושלום שריד חלילה, אלא כבש חרונו ואחר שהלך, העניש את מרים.",
+          "en": ""
+        }
+      ],
+      "questions": [
+        "1.  במה סטה מפשוטו של מקרא?",
+        "2. מה הרעיון הכלול בדבריו במהות העונש?",
+        "3.  מה הניע אותו לסטות מן הפשט?"
+      ]
+    }
+  ]
+}

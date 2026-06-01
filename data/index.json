@@ -1,5 +1,11 @@
 [
   {
+    "slug": "behaalotcha",
+    "title": { "he": "פרשת בהעלותך", "en": "Parshat Beha'alotcha — A Garden of Forking Paths" },
+    "author": { "he": "נחמה ליבוביץ", "en": "Nechama Leibowitz" },
+    "description": "Twenty-seven gilyonot, five themes, thirty years of return. The murmurers, Miriam, the Ark, the elders, the cloud. Choose her angle and walk the sheet."
+  },
+  {
     "slug": "nasso",
     "title": { "he": "פרשת נשא", "en": "Parshat Nasso — A Garden of Forking Paths" },
     "author": { "he": "נחמה ליבוביץ", "en": "Nechama Leibowitz" },
