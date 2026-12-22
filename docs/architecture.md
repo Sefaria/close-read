@@ -89,7 +89,7 @@ The `scroll-container` is a flexbox row. The step track (left, 40%) scrolls norm
 
 ### Mobile (<768px)
 
-Stacks vertically: primary text on top (sticky, auto-height), cards below.
+Stacks vertically: primary text on top (sticky, a fixed 45vh), cards below. `TextEffects.fitToPanel()` shrinks long passages to fit.
 
 ## Key Mechanisms
 

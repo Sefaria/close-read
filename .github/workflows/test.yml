@@ -17,6 +17,9 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - name: Data checks
         run: python -m pytest tests/test_data.py -q
+      - name: Provenance checks (quotes match the checked harvest)
+        if: always()
+        run: python -m pytest tests/test_provenance.py -q
       - name: Render checks (desktop + mobile, every branch)
         if: always()
         run: python -m pytest tests/test_render.py -q

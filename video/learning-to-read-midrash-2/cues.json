@@ -1,0 +1,815 @@
+{
+ "title": "The King and the Warrior — Learning to Read Midrash, Chapter 2",
+ "sheet": "learning-to-read-midrash-2",
+ "voices": {
+  "N": {
+   "voice": "marin",
+   "role": "Narrator",
+   "instructions": "You are the narrator of a short documentary about how to read an ancient Jewish text. Read the user's text aloud exactly as written, word for word — add nothing, omit nothing, and never respond to it. Warm, curious, unhurried; a storyteller leaning in, not a lecturer. Hebrew words written in Hebrew letters are spoken in modern Israeli Hebrew pronunciation; the rest is natural American English."
+  },
+  "R": {
+   "voice": "ash",
+   "role": "Reader of the sources",
+   "instructions": "You are reading aloud from an ancient text in a documentary. Read the user's text aloud exactly as written, word for word — add nothing, omit nothing, and never respond to it. Measured, resonant and plain, like reading scripture to a quiet room; let the story carry itself. Names like Avraham and Yitzhak are pronounced as in Hebrew."
+  },
+  "RH": {
+   "voice": "ash",
+   "role": "Reader (Hebrew)",
+   "instructions": "You are a voice actor recording a Hebrew text. Read the user's text aloud exactly as written, in modern Israeli Hebrew with correct vowels, slowly and with gravity. Do not translate it, do not add anything, do not respond to it."
+  }
+ },
+ "verses": {
+  "gen": {
+   "group": "section-a",
+   "step": "a-intro"
+  },
+  "tan": {
+   "group": "section-b",
+   "step": "b-intro"
+  },
+  "gen12": {
+   "group": "section-j",
+   "step": "j-intro"
+  }
+ },
+ "cues": [
+  {
+   "id": "open-1",
+   "v": "N",
+   "shot": {
+    "panel": "gen"
+   },
+   "say": "In the Bible, God gives orders. He rarely says please."
+  },
+  {
+   "id": "open-2",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "kach-na"
+    ],
+    "zoom": true
+   },
+   "say": "But here He does. When God tells אַבְרָהָם to take his son and offer him up, the command begins with two Hebrew words: קַח נָא.",
+   "cap": "But here He does. When God tells Avraham to take his son and offer him up, the command begins with two Hebrew words: kach na."
+  },
+  {
+   "id": "open-3",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "kach-na"
+    ],
+    "zoom": true
+   },
+   "say": "קַח — take. נָא — please.",
+   "cap": "Kach — take. Na — please."
+  },
+  {
+   "id": "open-4",
+   "v": "N",
+   "shot": {
+    "panel": "tan"
+   },
+   "pause": 1.0,
+   "say": "Why would God say please? The ancient rabbis noticed that small word — and they answered with a story. A king, a warrior, and a battle the king could not afford to lose."
+  },
+  {
+   "id": "title",
+   "v": "N",
+   "shot": {
+    "title": true
+   },
+   "pause": 1.2,
+   "say": "This is a close reading of chapter two of Simi Peters' Learning to Read מִדְרָשׁ: how a parable — a מָשָׁל — does its work.",
+   "cap": "This is a close reading of chapter two of Simi Peters' Learning to Read Midrash: how a parable — a mashal — does its work."
+  },
+  {
+   "id": "act1",
+   "v": "N",
+   "shot": {
+    "card": "act",
+    "kicker": "Part one",
+    "heading": "A Strange Command"
+   },
+   "pause": 0.6,
+   "say": "First, the story."
+  },
+  {
+   "id": "a-1",
+   "v": "N",
+   "shot": {
+    "panel": "gen"
+   },
+   "say": "It's called the עֲקֵדָה — the Binding of Isaac. The Bible tells it in just nineteen verses, and it begins like this.",
+   "cap": "It's called the Akeda — the Binding of Isaac. The Bible tells it in just nineteen verses, and it begins like this.",
+   "guide": true
+  },
+  {
+   "id": "a-2",
+   "v": "R",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "achar",
+     "nisah",
+     "hineni",
+     "kach-na",
+     "binkha",
+     "lekh",
+     "olah"
+    ]
+   },
+   "pause": 0.8,
+   "say": "And it was after these things, and the Lord tested אַבְרָהָם, and He said to him, “אַבְרָהָם,” and he said, “Here I am.” And He said, “Take, please, your son, your only one, the one you love, יִצְחָק, and go to the land of מוֹרִיָּה, and bring him up as a burnt offering on one of the mountains that I will show you.”",
+   "cap": "And it was after these things, and the Lord tested Avraham, and He said to him, “Avraham,” and he said, “Here I am.” And He said, “Take, please, your son, your only one, the one you love, Yitzhak, and go to the land of Moriah, and bring him up as a burnt offering on one of the mountains that I will show you.”"
+  },
+  {
+   "id": "a-3",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "kach-na",
+     "lekh"
+    ]
+   },
+   "say": "Look closely at the command. It's built like an order: לֵךְ, go, is in the imperative. But it's softened by one word: נָא, please. God rarely commands this way.",
+   "cap": "Look closely at the command. It's built like an order: lekh, go, is in the imperative. But it's softened by one word: na, please. God rarely commands this way."
+  },
+  {
+   "id": "a-4",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "kach-na"
+    ],
+    "zoom": true
+   },
+   "say": "Imagine the Ten Commandments saying, “Please, remember the Sabbath.” It would sound strange. Here, we hardly notice."
+  },
+  {
+   "id": "a-5",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "kach-na"
+    ],
+    "effect": "glow"
+   },
+   "say": "So which is it — a command, or a request?"
+  },
+  {
+   "id": "a-6",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "hineni",
+     "binkha",
+     "olah"
+    ]
+   },
+   "pause": 1.2,
+   "say": "And if it's only a request, why doesn't אַבְרָהָם refuse? He argued with God to save the city of Sodom. Here he says nothing at all. He gets up early the next morning, and goes.",
+   "cap": "And if it's only a request, why doesn't Avraham refuse? He argued with God to save the city of Sodom. Here he says nothing at all. He gets up early the next morning, and goes.",
+   "guide": true
+  },
+  {
+   "id": "act2",
+   "v": "N",
+   "shot": {
+    "card": "act",
+    "kicker": "Part two",
+    "heading": "The King and the Warrior"
+   },
+   "pause": 0.6,
+   "say": "The rabbis' answer."
+  },
+  {
+   "id": "b-1",
+   "v": "N",
+   "shot": {
+    "panel": "tan"
+   },
+   "say": "It comes from מִדְרָשׁ תַּנְחוּמָא, an early collection of rabbinic interpretation. מִדְרָשׁ means, roughly, searching out the text: reading every word as if it matters. Here is the passage.",
+   "cap": "It comes from Midrash Tanhuma, an early collection of rabbinic interpretation. Midrash means, roughly, searching out the text: reading every word as if it matters. Here is the passage."
+  },
+  {
+   "id": "b-2",
+   "v": "RH",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "kach-na",
+     "leshon-bakashah"
+    ],
+    "zoom": true,
+    "lang": "he",
+    "pad": 1.3
+   },
+   "say": "וַיֹּאמֶר קַח נָא, אֵין נָא אֶלָּא לְשׁוֹן בַּקָּשָׁה.",
+   "cap": "Vayomer kach na — ein na ela leshon bakashah."
+  },
+  {
+   "id": "b-3",
+   "v": "R",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "kach-na",
+     "leshon-bakashah"
+    ]
+   },
+   "say": "And He said, “Take, please.” The word please is nothing other than an expression of request."
+  },
+  {
+   "id": "b-4",
+   "v": "R",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "melekh",
+     "milchamot",
+     "gibor",
+     "notzeach",
+     "chazakah",
+     "amar-hamelekh",
+     "bevakashah",
+     "sarei",
+     "rishonot"
+    ],
+    "zoom": true,
+    "lang": "en",
+    "pad": 1.12
+   },
+   "say": "This may be compared to a king of flesh and blood, who had many wars come upon him, and he had one warrior who won all the wars. After some time, he was faced with a difficult battle. The king said to that warrior: “Please, I ask of you, stand for me in this war, so that my generals will not say, ‘Those first wars had no substance.’”"
+  },
+  {
+   "id": "b-5",
+   "v": "R",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "af-kakh",
+     "tishah",
+     "amadta",
+     "amod-li",
+     "shelo-yomru",
+     "rishonim"
+    ],
+    "zoom": true,
+    "lang": "en",
+    "pad": 1.12
+   },
+   "pause": 1.0,
+   "say": "Even so, the Holy One, blessed be He, said to אַבְרָהָם: “I have tested you with nine tests, and you have withstood them. Now stand for me in this test, so that they will not say, ‘Those first ones had no substance.’”",
+   "cap": "Even so, the Holy One, blessed be He, said to Avraham: “I have tested you with nine tests, and you have withstood them. Now stand for me in this test, so that they will not say, ‘Those first ones had no substance.’”"
+  },
+  {
+   "id": "b-6",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "melekh",
+     "milchamot",
+     "gibor",
+     "notzeach",
+     "chazakah",
+     "amar-hamelekh",
+     "bevakashah",
+     "sarei",
+     "rishonot"
+    ]
+   },
+   "say": "That's the whole מִדְרָשׁ. A story about a king — that's the מָשָׁל, the parable.",
+   "cap": "That's the whole midrash. A story about a king — that's the mashal, the parable."
+  },
+  {
+   "id": "b-7",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "af-kakh",
+     "tishah",
+     "amadta",
+     "amod-li",
+     "shelo-yomru",
+     "rishonim"
+    ]
+   },
+   "say": "And the story applied to God and אַבְרָהָם — that's the נִמְשָׁל.",
+   "cap": "And the story applied to God and Avraham — that's the nimshal."
+  },
+  {
+   "id": "b-8",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "af-kakh",
+     "tishah",
+     "amadta",
+     "amod-li",
+     "shelo-yomru",
+     "rishonim"
+    ],
+    "effect": "glow"
+   },
+   "say": "But at first glance, the parable adds nothing. Everything we need is right here: God asks אַבְרָהָם to stand for Him one more time. So why tell a story at all? Is it just decoration?",
+   "cap": "But at first glance, the parable adds nothing. Everything we need is right here: God asks Avraham to stand for Him one more time. So why tell a story at all? Is it just decoration?"
+  },
+  {
+   "id": "b-9",
+   "v": "N",
+   "shot": {
+    "card": "steps"
+   },
+   "pause": 1.2,
+   "say": "Peters' advice: assume the parable is doing real work, and read it as carefully as scripture itself. She does it in six steps. Divide it into parts. Read the story on its own. List its elements. Match them up. Draw conclusions. And go back to the Bible."
+  },
+  {
+   "id": "act3",
+   "v": "N",
+   "shot": {
+    "card": "act",
+    "kicker": "Part three",
+    "heading": "Reading the Parable"
+   },
+   "pause": 0.6,
+   "say": "So let's read."
+  },
+  {
+   "id": "c-1",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "kach-na",
+     "leshon-bakashah"
+    ],
+    "effect": "glow",
+    "zoom": true
+   },
+   "say": "Start with the first line. It never states a problem. It just says: נָא means request. We have to rebuild the question ourselves: why would a command use the language of asking? That's typical of מִדְרָשׁ. It gives you the answer, and you reconstruct the question.",
+   "cap": "Start with the first line. It never states a problem. It just says: na means request. We have to rebuild the question ourselves: why would a command use the language of asking? That's typical of midrash. It gives you the answer, and you reconstruct the question."
+  },
+  {
+   "id": "c-2",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "melekh",
+     "milchamot",
+     "gibor",
+     "notzeach",
+     "chazakah",
+     "amar-hamelekh",
+     "bevakashah",
+     "sarei",
+     "rishonot"
+    ]
+   },
+   "say": "Now read the parable as a story in its own right. Questions start to appear."
+  },
+  {
+   "id": "c-3",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "milchamot"
+    ],
+    "effect": "glow"
+   },
+   "say": "Why does this king have so many wars?"
+  },
+  {
+   "id": "c-4",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei",
+     "rishonot"
+    ],
+    "effect": "glow"
+   },
+   "say": "Why does he care so much what his own generals will say?"
+  },
+  {
+   "id": "c-5",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "gibor",
+     "notzeach",
+     "bevakashah"
+    ],
+    "effect": "glow"
+   },
+   "say": "And if he trusts his warrior — who has never lost — why does he need to ask?"
+  },
+  {
+   "id": "c-6",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "chazakah",
+     "rishonot"
+    ]
+   },
+   "pause": 1.0,
+   "say": "Notice what the story leaves out. No territory. No treasure. Not even the safety of the kingdom. These wars are about the king's reputation. Lose this one hard battle, and every earlier victory looks hollow."
+  },
+  {
+   "id": "d-1",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "melekh",
+     "af-kakh"
+    ]
+   },
+   "say": "Next, match each piece of the parable to its partner. The king — is God.",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-2",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "milchamot",
+     "tishah"
+    ]
+   },
+   "say": "Many wars — nine tests. Jewish tradition counts ten trials of אַבְרָהָם. This is the last.",
+   "cap": "Many wars — nine tests. Jewish tradition counts ten trials of Avraham. This is the last.",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-3",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "gibor",
+     "af-kakh"
+    ]
+   },
+   "say": "The warrior — אַבְרָהָם.",
+   "cap": "The warrior — Avraham.",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-4",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "notzeach",
+     "amadta"
+    ]
+   },
+   "say": "Won every war — withstood every test.",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-5",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "chazakah",
+     "amod-li"
+    ]
+   },
+   "say": "The difficult battle — this test, the Binding of Isaac.",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-6",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "bevakashah",
+     "amod-li"
+    ]
+   },
+   "say": "The king's request — God's request.",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-7",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei"
+    ],
+    "effect": "glow"
+   },
+   "pause": 0.0,
+   "say": "And the king's generals —",
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-8",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei",
+     "shelo-yomru"
+    ],
+    "effect": "glow"
+   },
+   "say": "nothing. God only says: so that they will not say. Who are they?",
+   "pause": 0.0,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-9",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "rishonot",
+     "rishonim"
+    ]
+   },
+   "say": "And the last line matches almost word for word.",
+   "pause": 0.6,
+   "take": "d-1..d-9"
+  },
+  {
+   "id": "d-10",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "milchamot",
+     "tishah"
+    ],
+    "effect": "glow"
+   },
+   "pause": 1.0,
+   "say": "Lined up this way, something strange appears. In the parable, the wars belong to the king. The warrior fights them for him. But in the Bible, the tests belong to אַבְרָהָם. And the מִדְרָשׁ makes them one and the same.",
+   "cap": "Lined up this way, something strange appears. In the parable, the wars belong to the king. The warrior fights them for him. But in the Bible, the tests belong to Avraham. And the midrash makes them one and the same."
+  },
+  {
+   "id": "e-1",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "milchamot",
+     "tishah",
+     "amod-li"
+    ]
+   },
+   "say": "That is the point. The binding of Isaac isn't really a test of whether אַבְרָהָם is able. A king doesn't plead with a warrior he doubts. It's an ordeal אַבְרָהָם goes through for God's sake. If he fails, the battle lost is God's.",
+   "cap": "That is the point. The binding of Isaac isn't really a test of whether Avraham is able. A king doesn't plead with a warrior he doubts. It's an ordeal Avraham goes through for God's sake. If he fails, the battle lost is God's."
+  },
+  {
+   "id": "e-2",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "leshon-bakashah",
+     "bevakashah",
+     "amod-li"
+    ]
+   },
+   "pause": 1.0,
+   "say": "So God's words really are a request. And a request may be stronger than an order. It appeals not to rank, but to loyalty."
+  },
+  {
+   "id": "f-1",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei"
+    ],
+    "effect": "glow",
+    "zoom": true
+   },
+   "say": "That leaves the gap. Who are the generals? In the Bible, God speaks to אַבְרָהָם alone. No one is watching.",
+   "cap": "That leaves the gap. Who are the generals? In the Bible, God speaks to Avraham alone. No one is watching."
+  },
+  {
+   "id": "f-2",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "shelo-yomru"
+    ]
+   },
+   "say": "Maybe the blank is ours to fill. Peters' students have suggested the angels, the nations of the world, the household of אַבְרָהָם waiting at the foot of the mountain.",
+   "cap": "Maybe the blank is ours to fill. Peters' students have suggested the angels, the nations of the world, the household of Avraham waiting at the foot of the mountain."
+  },
+  {
+   "id": "f-3",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei"
+    ]
+   },
+   "say": "But why make them the king's own generals, and not his enemies?"
+  },
+  {
+   "id": "f-4",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei",
+     "shelo-yomru"
+    ]
+   },
+   "say": "Here is Peters' boldest suggestion. Only one person is present at this private moment between God and אַבְרָהָם: the reader. If אַבְרָהָם had failed, we would be the ones to doubt.",
+   "cap": "Here is Peters' boldest suggestion. Only one person is present at this private moment between God and Avraham: the reader. If Avraham had failed, we would be the ones to doubt."
+  },
+  {
+   "id": "f-5",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "sarei"
+    ],
+    "effect": "glow",
+    "zoom": true
+   },
+   "pause": 1.2,
+   "say": "If אַבְרָהָם is the king's greatest warrior, then we, his descendants, are the king's generals.",
+   "cap": "If Avraham is the king's greatest warrior, then we, his descendants, are the king's generals."
+  },
+  {
+   "id": "g-1",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "kach-na",
+     "leshon-bakashah",
+     "af-kakh",
+     "tishah",
+     "amadta",
+     "amod-li",
+     "shelo-yomru",
+     "rishonim"
+    ]
+   },
+   "say": "Now take the parable away. We still learn that God is asking. But we lose almost everything else: that אַבְרָהָם stands for God in the world, that his failure would cost God's good name, that the test isn't for his sake at all.",
+   "cap": "Now take the parable away. We still learn that God is asking. But we lose almost everything else: that Avraham stands for God in the world, that his failure would cost God's good name, that the test isn't for his sake at all."
+  },
+  {
+   "id": "g-2",
+   "v": "N",
+   "shot": {
+    "panel": "tan",
+    "hl": [
+     "melekh",
+     "milchamot",
+     "gibor",
+     "notzeach",
+     "chazakah",
+     "amar-hamelekh",
+     "bevakashah",
+     "sarei",
+     "rishonot"
+    ],
+    "effect": "glow"
+   },
+   "pause": 1.2,
+   "say": "The message lives in the difference between the story and the thing it explains."
+  },
+  {
+   "id": "act4",
+   "v": "N",
+   "shot": {
+    "card": "act",
+    "kicker": "Part four",
+    "heading": "Back to the Text"
+   },
+   "pause": 0.6,
+   "say": "Now go back to the Bible."
+  },
+  {
+   "id": "h-1",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "kach-na"
+    ],
+    "effect": "glow",
+    "zoom": true
+   },
+   "say": "That small word, נָא, so easy to skim past, hints at a relationship we might not have dared to imagine. Not only King and subject, but trust, and love — and even, in a way, need.",
+   "cap": "That small word, na, so easy to skim past, hints at a relationship we might not have dared to imagine. Not only King and subject, but trust, and love — and even, in a way, need."
+  },
+  {
+   "id": "h-2",
+   "v": "N",
+   "shot": {
+    "panel": "gen",
+    "hl": [
+     "binkha",
+     "olah"
+    ]
+   },
+   "pause": 1.0,
+   "say": "And it asks us to imagine a devotion almost beyond imagining: the devotion of אַבְרָהָם to the God who asked.",
+   "cap": "And it asks us to imagine a devotion almost beyond imagining: the devotion of Avraham to the God who asked."
+  },
+  {
+   "id": "h-3",
+   "v": "N",
+   "shot": {
+    "panel": "gen12",
+    "hl": [
+     "al-tishlach"
+    ]
+   },
+   "say": "At the top of the mountain, a voice from heaven stops the hand of אַבְרָהָם.",
+   "cap": "At the top of the mountain, a voice from heaven stops the hand of Avraham."
+  },
+  {
+   "id": "h-4",
+   "v": "R",
+   "shot": {
+    "panel": "gen12",
+    "hl": [
+     "atah-yadati",
+     "yere"
+    ]
+   },
+   "say": "For now I know that you fear God."
+  },
+  {
+   "id": "h-5",
+   "v": "N",
+   "shot": {
+    "rashi": true
+   },
+   "say": "Peters opens her chapter with the medieval commentator רַשִׁ״י, on these words. He hears God saying: From now on, I have an answer for Satan, and for the nations who wonder at My love for you.",
+   "cap": "Peters opens her chapter with the medieval commentator Rashi, on these words. He hears God saying: From now on, I have an answer for Satan, and for the nations who wonder at My love for you."
+  },
+  {
+   "id": "h-6",
+   "v": "N",
+   "shot": {
+    "rashi": true
+   },
+   "pause": 1.0,
+   "say": "Doubters, watching from outside. Set them beside the king's generals, and ask: is God's answer for them — or for us?"
+  },
+  {
+   "id": "h-7",
+   "v": "N",
+   "shot": {
+    "panel": "gen12",
+    "hl": [
+     "yere",
+     "lo-chasakhta"
+    ]
+   },
+   "pause": 1.5,
+   "say": "Once we see that the tests of אַבְרָהָם and the king's wars are one and the same, this familiar story stops being comfortable. It becomes a challenge — to אַבְרָהָם, and to everyone who reads it.",
+   "cap": "Once we see that the tests of Avraham and the king's wars are one and the same, this familiar story stops being comfortable. It becomes a challenge — to Avraham, and to everyone who reads it."
+  },
+  {
+   "id": "credits",
+   "v": null,
+   "shot": {
+    "card": "credits"
+   },
+   "hold": 11.0
+  }
+ ]
+}

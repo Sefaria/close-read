@@ -117,6 +117,11 @@ above and below — sliding the ref label up under the breadcrumb. Use `align-it
 center` (falls back to top-align on overflow) and keep `padding-top` ≥ 4.5rem to clear
 the breadcrumb.
 
+### Hidden tabs never activate cards
+ScrollTrigger also depends on `requestAnimationFrame`, so in a background tab or a hidden embedded
+browser pane no card activates and the page looks broken. Verify with Playwright screenshots or a
+visible tab before debugging the engine.
+
 ### Local-dev caching
 `python3 -m http.server` sends no `Cache-Control` headers, so the browser holds stale
 JS/CSS/HTML. Symptom: "I fixed it but still see the bug." Defenses, all in place:
