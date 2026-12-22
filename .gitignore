@@ -6,3 +6,6 @@
 
 # Python bytecode
 __pycache__/
+
+# Rendered videos are too big for git; they are GitHub Release assets
+video/**/*.mp4

@@ -621,3 +621,7 @@ The verse cache now strips MAM's variant notes (4:13, 5:1).
 2. **1942 [52]:** a faded word, «לפשוטו»; the digitized reading is used.
 3. **1964 «לעונשים»:** the Akeidah on Sefaria (Pressburg) reads «לאנשים», and the English
    follows it.
+4. **The one overview card about her** ("She wrote on this parsha every year…"): keep or cut?
+   Noach has the same question.
+5. **Bracketed reference corrections in the English** (her slips, listed above, e.g. "Psalms 78
+   [82:6–7]"): is this the right pattern for every parsha?

@@ -96,6 +96,8 @@ little as possible and steps aside so the sources speak.
 - **Never states her question for her,** above all when her question asks the student to
   find the question.
 - Doesn't name who speaks next; the source label does that.
+- **Doesn't annotate our own process.** No "English translation ours" or "the codex is our
+  addition" on a card. Provenance goes in the research pack.
 
 **What the narrator never does:**
 - **Never moralizes.** No life lessons, no "and so we learn that…". The reader draws the

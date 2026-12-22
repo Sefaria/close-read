@@ -4,7 +4,7 @@ A data-driven scrollytelling engine for Torah study in the style of NYT's "Close
 
 Built for Nechama Leibowitz's study sheets.
 
-Per-module detail (engine, text effects, CSS, data contract, Nechama workflow, gotchas) lives in the Sefaria wiki at `sefaria-wiki/wiki/repos/close-read/` — start at `_index.md`. Update those pages when you change a module; they replaced the old `agent_docs/` tree.
+Per-module detail (engine, text effects, CSS, data contract, Nechama workflow, gotchas) lives in the (private) Sefaria wiki at `sefaria-wiki/wiki/areas/engineering/repos/close-read/` — start at `_index.md`. Update those pages when you change a module; they replaced the old `agent_docs/` tree.
 
 ## Key Documentation
 
@@ -46,8 +46,11 @@ python3 -m pytest -k "nasso and mobile"
   - the card is readable and not covered by the sticky panel;
   - fixed nav doesn't overlap text, and there are no `undefined`s or console errors.
   It also clicks through the branches and walks back with history.
+- `tests/test_provenance.py` checks that every quoted card in a scan-checked Nechama sheet (Bereshit, Noach) is a verbatim slice of its harvest in `research/`.
 - `tests/sheetmodel.py` mirrors the engine's grouping, branching and active-verse rules. Change it when you change `groupSections`, `pathToVisibleSet` or `activateStep`.
-- New sheets are picked up from `data/index.json` automatically. CI runs both layers on every PR (`.github/workflows/test.yml`).
+- New sheets are picked up from `data/index.json` automatically. CI runs all three files on every PR (`.github/workflows/test.yml`).
+
+`AGENTS.md` and `.agents/skills` are symlinks to `CLAUDE.md` and `.claude/skills`, so edit only the latter.
 
 ## Stack
 

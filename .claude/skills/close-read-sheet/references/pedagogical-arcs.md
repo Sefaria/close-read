@@ -94,7 +94,7 @@ or similar.
 In brief: inventory her sheets (Sefaria user 54380) → cluster into themes (Level 0) →
 pick dated gilyonot per theme (Level 1) → render each sheet faithfully as a leaf. Two
 artifacts: a research pack (`research/parshiyot/<parsha>.md`) and `data/<parsha>.json`.
-The worked example is `data/nasso.json`. The editorial guidance (voice, source density,
+The worked examples are `data/noach.json` (the newest template) and `data/bereshit.json`; don't copy `data/nasso.json`, which predates the scan check. The editorial guidance (voice, source density,
 faithfulness) and the quality/error discipline live in that skill's `references/`.
 
 ---

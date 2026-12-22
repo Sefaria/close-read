@@ -109,7 +109,8 @@ or twice per parsha.
 
 - **Scan check.** For every chosen section, check the digitization against her scan
   (`https://www.nechama.org.il/pdf/<n>.pdf`, every page; most are two). Method, format and
-  calibration are in `bereshit-scancheck/README.md`. It's verification, not
+  calibration are in `bereshit-scancheck/README.md`. Render pages with PyMuPDF (`fitz`): macOS
+  `qlmanage` shows only page 1. It's verification, not
   transcription. Spot-check one finding per checker yourself.
 - **Transcribe** any sheet whose digitization lost her questions, and have a person verify
   the part you'll use.
